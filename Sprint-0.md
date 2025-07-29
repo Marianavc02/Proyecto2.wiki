@@ -46,7 +46,7 @@
   </tbody>
 </table>
 
-### 3.2 Público objetivo y contexto
+### 3.3 Público objetivo y contexto
 <img width="1024" height="768" alt="1" src="https://github.com/user-attachments/assets/9feadbca-481a-4409-bc11-c18f9536ec07" />
 <img width="1024" height="768" alt="2" src="https://github.com/user-attachments/assets/2bb227a4-8f6c-45a6-8fa5-6c9a301bdfae" />
 
