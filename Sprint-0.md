@@ -32,6 +32,30 @@ Todas las evidencias y registros detallados de las reuniones semanales (weekly) 
 # 3. Definición del producto.
 ## Sección 1
 ### 3.1 Descripción del problema y su solución software
+En la sede Medellín de la empresa Stanley BLack & Decker, actualmente no existe un sistema que permita a los empleados acceder al beneficio de adquirir productos a precio de fábrica, tal como ocurre en otras sedes. Como respuesta a esta necesidad, la empresa decidió implemnetar un piloto que consistía en compartir un archivo Excel con el catálogo de productos (incluyendo imagen, referencia, código de barras, precio y cantidad mínima de pedido), y un formulario de Microsoft Forms donde los empleados debían ingresar su ID, correo electrónico y los códigos de los productos deseados.
+
+Este proceso resultó ser ineficiente tanto para los empleados como para el administrador. Para los usuarios, la experiencia era confusa y poco intuitiva, ya que debían buscar manualmente en un extenso Excel, copiar los códigos de los productos y luego pegarlos en el formulario. Para el administrador, la revisión de las solicitudes era aún más compleja: debía filtrar, corregir, aprobar o editar manualmente cada pedido, además de asegurarse de cumplir cuertas reglas d enegocio, lo que hacía que el proceso fuera largo, propenso a errores y difícil de escalar.
+
+Nuestra solución consiste en el desarrollo de una plataforma web centralizada, que permita a los empleados acceder de forma segura mediante autenticación con correo y contraseña. Desde allí, podrán visualizar un catálogo interactivo de productos (similar a una tienda en línea) en el que podrán filtrar por características como nombre, marca o tipo de herramienta, y agregar productos a un carrito para realizar su pedido de forma sencilla.
+
+El sistema incorporará reglas de negocio, como:
+
+* Límite de 5 productos por pedido.
+
+* Cada producto debe ser de una referencia distinta.
+
+* Algunas herramientas estarán sujetas a compra colectiva (solo serán procesadas si un número mínimo de empleados las solicita).
+
+Desde el lado administrativo, la plataforma permitirá:
+
+* Visualizar y descargar informes detallados de los pedidos realizados por cada empleado.
+
+* Consultar el valor total del pedido, ya que este se descuenta vía nómina.
+
+* Configurar fechas de apertura y cierre del sistema de pedidos, dado que el beneficio solo está disponible por temporadas específicas.
+
+Esta solución busca optimizar la experiencia del usuario, reducir errores y automatizar tareas que actualmente consumen mucho tiempo, brindando una herramienta más eficiente y escalable tanto para empleados como para el área administrativa.
+
 ### 3.2 Personas y roles del proyecto
 <h2>Equipo de Trabajo</h2>
 
