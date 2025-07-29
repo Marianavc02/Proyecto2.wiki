@@ -15,7 +15,7 @@
 ### 3.6 Requisitos Funcionales
 ### 3.7 Exploración de antecedentes
 
-##Sección 3
+## Sección 3
 ### 3.8 Story Mapping 
 ### 3.9 Backlog
 ### 3.10 Sprint 1 Planning
