@@ -27,7 +27,7 @@ Sin embargo, el equipo podrá hacer mención del proyecto de forma general como 
 
 Todas las evidencias y registros detallados de las reuniones semanales (weekly) podrán ser consultados en el siguiente enlace del repositorio del proyecto:
 
-[Weekly](https://github.com/Marianavc02/Proyecto2/wiki/Weekly)
+[Weekly Reports](https://github.com/Marianavc02/Proyecto2/wiki/Weekly)
 
 # 3. Definición del producto.
 ## Sección 1
