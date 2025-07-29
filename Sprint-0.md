@@ -121,7 +121,41 @@ Estas con algunos de los istemas que encontramos con similitud a lo requerido
 ### 4.3 Modelado del dominio
 ### 4.4 Descripción de los componentes
 ### 4.5 Diagrama de componentes del sistema
-
+### 4.6 Tecnologías 
+<table border="1" cellspacing="0" cellpadding="8">
+  <thead>
+    <tr>
+      <th>COMPONENTE</th>
+      <th>TECNOLOGÍA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Frontend</td>
+      <td>HTML5, CSS3, Bootstrap 5</td>
+    </tr>
+    <tr>
+      <td>Backend</td>
+      <td>Django (Python)</td>
+    </tr>
+    <tr>
+      <td>Base de datos</td>
+      <td>PostgreSQL</td>
+    </tr>
+    <tr>
+      <td>Recomendador</td>
+      <td>Open AI o Gemini</td>
+    </tr>
+    <tr>
+      <td>Hosting</td>
+      <td>Hosting propio de la empresa o AWS</td>
+    </tr>
+    <tr>
+      <td>Control de versiones</td>
+      <td>GitHub</td>
+    </tr>
+  </tbody>
+</table>
 # 5. Interfaces.
 ### 5.1 Prototipo
 ### 5.2 Prueba de prototipo
