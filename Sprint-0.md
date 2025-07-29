@@ -25,6 +25,10 @@ Sin embargo, el equipo podrá hacer mención del proyecto de forma general como 
 
 # 2. Evidencias de las ceremonias.
 
+Todas las evidencias y registros detallados de las reuniones semanales (weekly) podrán ser consultados en el siguiente enlace del repositorio del proyecto:
+
+[Weekly](https://github.com/Marianavc02/Proyecto2/wiki/Weekly)
+
 # 3. Definición del producto.
 ## Sección 1
 ### 3.1 Descripción del problema y su solución software
