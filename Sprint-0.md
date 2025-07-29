@@ -18,6 +18,58 @@
 ## Sección 2
 ### 3.6 Requisitos Funcionales
 ### 3.7 Exploración de antecedentes
+Estas con algunos de los istemas que encontramos con similitud a lo requerido 
+<h1>Comparativa de Plataformas de Beneficios para Empleados</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th>Aspecto</th>
+      <th>Bonda</th>
+      <th>CSC de la Alcaldía de Medellín</th>
+      <th>Empuls</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Funcionalidad</strong></td>
+      <td>Cupones, reconocimientos, puntos, comunicación y sorteos</td>
+      <td>Catálogo de herramientas y beneficios con buscador y filtros.<br>Carrito de compras interno.</td>
+      <td>Combina beneficios, acceso anticipado a salarios, gamificación.</td>
+    </tr>
+    <tr>
+      <td><strong>UX</strong></td>
+      <td>Interfaz atractiva, navegación fácil, buena onboarding</td>
+      <td>Interfaz intuitiva y responsive.<br>Login con autenticación segura</td>
+      <td>Experiencia personalizada con IA.</td>
+    </tr>
+    <tr>
+      <td><strong>Tecnologías</strong></td>
+      <td>Infraestructura con AWS, Google Cloud, autoescalable.<br>Integración con SSO y API’s</td>
+      <td>React, Angular o Vue.js.<br>PostgreSQL / MySQL.<br>AWS</td>
+      <td>Backend inteligente, nube, analítica avanzada.</td>
+    </tr>
+    <tr>
+      <td><strong>Modelo de Negocio</strong></td>
+      <td>Pago según módulos elegidos (gratis módulos iniciales) y servicios</td>
+      <td>Plataforma interna corporativa</td>
+      <td>SaaS escalable por usuario</td>
+    </tr>
+    <tr>
+      <td><strong>Seguridad</strong></td>
+      <td>Datos cifrados TLS 1.2 y AES-256 en reposo.<br>Infraestructura certificada AWS / Google</td>
+      <td>Encriptación de contraseñas (bcrypt/Argon2).<br>HTTPS y TLS.</td>
+      <td>Cifrado de datos.<br>Cumplimiento de estándares.</td>
+    </tr>
+    <tr>
+      <td><strong>Rendimiento</strong></td>
+      <td>Plataforma altamente escalable en LATAM atendiendo miles de usuarios</td>
+      <td>Redis / Memcached.<br>Escalabilidad horizontal con microservicios.</td>
+      <td>Enfoque en engagement y retención.</td>
+    </tr>
+  </tbody>
+</table>
+
 
 ## Sección 3
 ### 3.8 Story Mapping 
