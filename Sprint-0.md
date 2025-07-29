@@ -85,6 +85,8 @@ Por otro lado, Valeria, una empleada interesada en acceder al beneficio (tal com
 <img width="1024" height="768" alt="Mapa empatía Empleado" src="https://github.com/user-attachments/assets/61b73509-64e4-4a0f-9319-93dd1909abb3" />
 
 
+**Diagrama de contexto:**
+
 
 
 ### 3.4 Descripción del proceso de interacción
