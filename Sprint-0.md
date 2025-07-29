@@ -76,12 +76,13 @@ Todas las evidencias y registros detallados de las reuniones semanales (weekly) 
 **Publico Objetivo:**
 
 Luisa es la administradora encargada de gestionar las solicitudes de compra de herramientas para los empleados de la Stanley Black & Decker sede Medellín. Su labor incluye compartir un catalogo de herramientas que se encunetra en un archivo Excel y un formulario para las solicitudes con los colaboradores, además de revisar, corregir, editar y aprobar manualmente cada solicitud. Esta gestión manual consume gran parte de su tiempo y hace que el proceso pierda eficiencia.
+<img width="1024" height="768" alt="Mapa empatía Admin" src="https://github.com/user-attachments/assets/d2771c2b-09f4-4486-a58e-b28d8d157c5a" />
 
-<img width="1024" height="768" alt="Mapa empatía Empleado" src="https://github.com/user-attachments/assets/61b73509-64e4-4a0f-9319-93dd1909abb3" />
+
 
 Por otro lado, Valeria, una empleada interesada en acceder al beneficio (tal como lo hacen sus compañeros de otra sede) se enfrentó a un proceso poco amigable. Durante el piloto, notó que debía desplazarse por el catalogo en Excel extenso para identificar las herramientas deseadas, copiar el código de barras de cada una y luego diligenciar un formulario en Microsoft Forms con esa información. Este flujo de trabajo no solo resulta largo y tedioso, sino que además tiene un alto riesgo de errores humanos, dificultando su experiencia como usuario.
 
-<img width="1024" height="768" alt="Mapa empatía Admin" src="https://github.com/user-attachments/assets/d2771c2b-09f4-4486-a58e-b28d8d157c5a" />
+<img width="1024" height="768" alt="Mapa empatía Empleado" src="https://github.com/user-attachments/assets/61b73509-64e4-4a0f-9319-93dd1909abb3" />
 
 
 
