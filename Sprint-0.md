@@ -1,5 +1,17 @@
 # 1. Acuerdos con el cliente.
- 
+ Durante la reunión inicial sostenida con el cliente, se definieron los siguientes acuerdos para garantizar una adecuada ejecución del proyecto y mantener una comunicación fluida entre ambas partes:
+1. Acuerdo de confidencialidad: 
+Ambas partes se comprometen a firmar un acuerdo de confidencialidad con el fin de proteger la información sensible y los datos entregados por el cliente durante el desarrollo del proyecto.
+2. Periodicidad de las Reuniones:
+Se acordó realizar reuniones de seguimiento Aproximadamnete cada dos semanas con el cliente, con el objetivo de presentar avances, resolver inquietudes y recibir retroalimentación sobre el estado del proyecto.
+3. Canales de Comunicación:
+Para facilitar la comunicación entre el equipo de desarrollo y el cliente, se definieron como canales oficiales Microsoft Teams, correo outlook y WhatsApp. Se utilizarán según la naturaleza y urgencia de los temas a tratar.
+4. Disponibilidad del Cliente
+El cliente se comprometió a estar disponible para revisar entregables y proporcionar información o aprobaciones necesarias para el avance oportuno del proyecto.
+5. Propiedad intelectual:
+Se acuerda que toda la propiedad intelectual generada durante el desarrollo del proyecto —incluyendo el código fuente, documentación técnica y cualquier otro entregable pertenece exclusivamente al cliente. El equipo de desarrollo no podrá reutilizar, replicar ni divulgar el contenido técnico o funcional del proyecto sin autorización expresa del cliente.
+
+Sin embargo, el equipo podrá hacer mención del proyecto de forma general como parte de su experiencia profesional o académica, indicando únicamente el nombre del cliente, el tipo de solución desarrollada y su rol en el equipo, sin revelar detalles técnicos, comerciales ni información confidencial.
 
 # 2. Evidencias de las ceremonias.
 
