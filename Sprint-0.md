@@ -13,7 +13,7 @@ Se acordó realizar reuniones de seguimiento Aproximadamnete cada dos semanas co
 
 Para facilitar la comunicación entre el equipo de desarrollo y el cliente, se definieron como canales oficiales Microsoft Teams, correo outlook y WhatsApp. Se utilizarán según la naturaleza y urgencia de los temas a tratar.
 
-**4. Disponibilidad del Cliente: **
+**4. Disponibilidad del Cliente:**
 
 El cliente se comprometió a estar disponible para revisar entregables y proporcionar información o aprobaciones necesarias para el avance oportuno del proyecto.
 
