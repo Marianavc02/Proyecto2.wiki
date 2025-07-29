@@ -7,6 +7,45 @@
 ## Sección 1
 ### 3.1 Descripción del problema y su solución software
 ### 3.2 Personas y roles del proyecto
+<h2>Equipo de Trabajo</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Correo</th>
+      <th>Roles</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Alexandra Hurtado David</td>
+      <td>ahurtadod@eafit.edu.co</td>
+      <td>Scrum Master / Diseño</td>
+    </tr>
+    <tr>
+      <td>Mariana Valderrama Castañeda</td>
+      <td>mvalderrc1@eafit.edu.co</td>
+      <td>UX / Arquitecta</td>
+    </tr>
+    <tr>
+      <td>Maria Alejandra Ocampo Giraldo</td>
+      <td>maocampog1@eafit.edu.co</td>
+      <td>Arquitecta / Diseño</td>
+    </tr>
+    <tr>
+      <td>Luis Angel Nerio Pereira</td>
+      <td>laneriop@eafit.edu.co</td>
+      <td>Tester / Programador</td>
+    </tr>
+    <tr>
+      <td>Camilo Salazar Acevedo</td>
+      <td>csalazara@eafit.edu.co</td>
+      <td>Tester / Programador</td>
+    </tr>
+  </tbody>
+</table>
+
 ### 3.2 Público objetivo y contexto
 <img width="1024" height="768" alt="1" src="https://github.com/user-attachments/assets/9feadbca-481a-4409-bc11-c18f9536ec07" />
 <img width="1024" height="768" alt="2" src="https://github.com/user-attachments/assets/2bb227a4-8f6c-45a6-8fa5-6c9a301bdfae" />
