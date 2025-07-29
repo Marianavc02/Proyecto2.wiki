@@ -73,9 +73,9 @@ Todas las evidencias y registros detallados de las reuniones semanales (weekly) 
 </table>
 
 ### 3.3 Público objetivo y contexto
-<
+**Publico Objetivo:**
 <img width="1024" height="768" alt="Mapa conceptual de empatía de UX experiencia de usuario ilustrado neutro" src="https://github.com/user-attachments/assets/58f1fac1-a6bf-4152-aaac-c6b1037e7e5c" />
-img width="1024" height="768" alt="1" src="https://github.com/user-attachments/assets/9feadbca-481a-4409-bc11-c18f9536ec07" />
+<img width="1024" height="768" alt="1" src="https://github.com/user-attachments/assets/9feadbca-481a-4409-bc11-c18f9536ec07" />
 
 
 
