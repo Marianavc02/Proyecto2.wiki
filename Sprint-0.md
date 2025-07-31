@@ -158,7 +158,7 @@ Identifique e incluya una definición de los conceptos, términos o expresiones 
 
 ### 2.2 Exploración de antecedentes 
 Estas con algunos de los istemas que encontramos con similitud a lo requerido 
-<h1>Comparativa de Plataformas de Beneficios para Empleados</h1>
+### Comparativa de Plataformas de Beneficios para Empleados
 
 <table>
   <thead>
