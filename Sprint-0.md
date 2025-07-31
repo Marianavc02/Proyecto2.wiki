@@ -24,48 +24,13 @@
 5. [Diseño de Interfaces](#5-diseño-de-interfaces)  
    - [5.1 Prototipo](#51-prototipo)  
    - [5.2 Prueba de prototipo](#52-prueba-de-prototipo)  
+-----
 
-
-
-
-
-
-
-
-# 1. Acuerdos con el cliente.
-Durante la reunión inicial sostenida con el cliente, se definieron los siguientes acuerdos para garantizar una adecuada ejecución del proyecto y mantener una comunicación fluida entre ambas partes:
-
-**1. Acuerdo de confidencialidad:**
- 
-Ambas partes se comprometen a firmar un acuerdo de confidencialidad con el fin de proteger la información sensible y los datos entregados por el cliente durante el desarrollo del proyecto.
-
-**2. Periodicidad de las Reuniones:**
-
-Se acordó realizar reuniones de seguimiento Aproximadamnete cada dos semanas con el cliente, con el objetivo de presentar avances, resolver inquietudes y recibir retroalimentación sobre el estado del proyecto.
-
-**3. Canales de Comunicación:**
-
-Para facilitar la comunicación entre el equipo de desarrollo y el cliente, se definieron como canales oficiales Microsoft Teams, correo outlook y WhatsApp. Se utilizarán según la naturaleza y urgencia de los temas a tratar.
-
-**4. Disponibilidad del Cliente:**
-
-El cliente se comprometió a estar disponible para revisar entregables y proporcionar información o aprobaciones necesarias para el avance oportuno del proyecto.
-
-**5. Propiedad intelectual:**
-
-Se acuerda que toda la propiedad intelectual generada durante el desarrollo del proyecto —incluyendo el código fuente, documentación técnica y cualquier otro entregable pertenece exclusivamente al cliente. El equipo de desarrollo no podrá reutilizar, replicar ni divulgar el contenido técnico o funcional del proyecto sin autorización expresa del cliente.
-
-Sin embargo, el equipo podrá hacer mención del proyecto de forma general como parte de su experiencia profesional o académica, indicando únicamente el nombre del cliente, el tipo de solución desarrollada y su rol en el equipo, sin revelar detalles técnicos, comerciales ni información confidencial.
-
-# 2. Evidencias de las ceremonias.
-
-Todas las evidencias y registros detallados de las reuniones semanales (weekly) podrán ser consultados en el siguiente enlace del repositorio del proyecto:
-
-[Weekly Reports](https://github.com/Marianavc02/Proyecto2/wiki/Weekly)
-
-# 3. Definición del producto.
-## Sección 1
-### 3.1 Descripción del problema y su solución software
+# 1. Generalidades del Proyecto
+     
+   
+### 1.1 Descripción del problema y su solución software
+----
 En la sede Medellín de la empresa Stanley BLack & Decker, actualmente no existe un sistema que permita a los empleados acceder al beneficio de adquirir productos a precio de fábrica, tal como ocurre en otras sedes. Como respuesta a esta necesidad, la empresa decidió implemnetar un piloto que consistía en compartir un archivo Excel con el catálogo de productos (incluyendo imagen, referencia, código de barras, precio y cantidad mínima de pedido), y un formulario de Microsoft Forms donde los empleados debían ingresar su ID, correo electrónico y los códigos de los productos deseados.
 
 Este proceso resultó ser ineficiente tanto para los empleados como para el administrador. Para los usuarios, la experiencia era confusa y poco intuitiva, ya que debían buscar manualmente en un extenso Excel, copiar los códigos de los productos y luego pegarlos en el formulario. Para el administrador, la revisión de las solicitudes era aún más compleja: debía filtrar, corregir, aprobar o editar manualmente cada pedido, además de asegurarse de cumplir cuertas reglas d enegocio, lo que hacía que el proceso fuera largo, propenso a errores y difícil de escalar.
@@ -90,7 +55,40 @@ Desde el lado administrativo, la plataforma permitirá:
 
 Esta solución busca optimizar la experiencia del usuario, reducir errores y automatizar tareas que actualmente consumen mucho tiempo, brindando una herramienta más eficiente y escalable tanto para empleados como para el área administrativa.
 
-### 3.2 Personas y roles del proyecto
+---
+
+- Acuerdos con el cliente.
+Durante la reunión inicial sostenida con el cliente, se definieron los siguientes acuerdos para garantizar una adecuada ejecución del proyecto y mantener una comunicación fluida entre ambas partes:
+
+**a. Acuerdo de confidencialidad:**
+ 
+Ambas partes se comprometen a firmar un acuerdo de confidencialidad con el fin de proteger la información sensible y los datos entregados por el cliente durante el desarrollo del proyecto.
+
+**b. Periodicidad de las Reuniones:**
+
+Se acordó realizar reuniones de seguimiento Aproximadamnete cada dos semanas con el cliente, con el objetivo de presentar avances, resolver inquietudes y recibir retroalimentación sobre el estado del proyecto.
+
+**c. Canales de Comunicación:**
+
+Para facilitar la comunicación entre el equipo de desarrollo y el cliente, se definieron como canales oficiales Microsoft Teams, correo outlook y WhatsApp. Se utilizarán según la naturaleza y urgencia de los temas a tratar.
+
+**d. Disponibilidad del Cliente:**
+
+El cliente se comprometió a estar disponible para revisar entregables y proporcionar información o aprobaciones necesarias para el avance oportuno del proyecto.
+
+**e. Propiedad intelectual:**
+
+Se acuerda que toda la propiedad intelectual generada durante el desarrollo del proyecto —incluyendo el código fuente, documentación técnica y cualquier otro entregable pertenece exclusivamente al cliente. El equipo de desarrollo no podrá reutilizar, replicar ni divulgar el contenido técnico o funcional del proyecto sin autorización expresa del cliente.
+
+Sin embargo, el equipo podrá hacer mención del proyecto de forma general como parte de su experiencia profesional o académica, indicando únicamente el nombre del cliente, el tipo de solución desarrollada y su rol en el equipo, sin revelar detalles técnicos, comerciales ni información confidencial.
+
+# f. Evidencias de las ceremonias.
+
+Todas las evidencias y registros detallados de las reuniones semanales (weekly) podrán ser consultados en el siguiente enlace del repositorio del proyecto:
+
+[Weekly Reports](https://github.com/Marianavc02/Proyecto2/wiki/Weekly)
+
+### 1.2 Personas y roles del proyecto 
 <h2>Equipo de Trabajo</h2>
 
 <table>
@@ -130,7 +128,7 @@ Esta solución busca optimizar la experiencia del usuario, reducir errores y aut
   </tbody>
 </table>
 
-### 3.3 Público objetivo y contexto
+### 1.3 Público objetivo y contexto 
 **Publico Objetivo:**
 
 Luisa es la administradora encargada de gestionar las solicitudes de compra de herramientas para los empleados de la Stanley Black & Decker sede Medellín. Su labor incluye compartir un catalogo de herramientas que se encunetra en un archivo Excel y un formulario para las solicitudes con los colaboradores, además de revisar, corregir, editar y aprobar manualmente cada solicitud. Esta gestión manual consume gran parte de su tiempo y hace que el proceso pierda eficiencia.
@@ -142,17 +140,22 @@ Por otro lado, Valeria, una empleada interesada en acceder al beneficio (tal com
 
 <img width="1024" height="768" alt="Mapa empatía Empleado" src="https://github.com/user-attachments/assets/61b73509-64e4-4a0f-9319-93dd1909abb3" />
 
+----
+RECOMENDACIÓN: Elaborar un diagrama de contexto.
+----
+###  1.4 Descripción del proceso de interacción
 
-**Diagrama de contexto:**
+Una descripción textual o a través de un diagrama de flujo que demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.
 
 
+### 1.5 Glosario de términos
+Identifique e incluya una definición de los conceptos, términos o expresiones particulares al problema.
 
-### 3.4 Descripción del proceso de interacción
-### 3.5 Glosario de términos
 
-## Sección 2
-### 3.6 Requisitos Funcionales
-### 3.7 Exploración de antecedentes
+# 2. Determinación de necesidades
+### 2.1 Requisitos funcionales 
+
+###2.2 Exploración de antecedentes 
 Estas con algunos de los istemas que encontramos con similitud a lo requerido 
 <h1>Comparativa de Plataformas de Beneficios para Empleados</h1>
 
