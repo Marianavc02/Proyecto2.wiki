@@ -1,46 +1,30 @@
-## 1. Generalidades del Proyecto
+1. [Generalidades del Proyecto](#1-generalidades-del-proyecto)  
+   - [1.1 Descripción del problema y su solución software](#11-descripción-del-problema-y-su-solución-software)  
+   - [1.2 Personas y roles del proyecto](#12-personas-y-roles-del-proyecto)  
+   - [1.3 Público objetivo y contexto](#13-público-objetivo-y-contexto)  
+   - [1.4 Descripción del proceso de interacción](#14-descripción-del-proceso-de-interacción)  
+   - [1.5 Glosario de términos](#15-glosario-de-términos)  
 
-### Descripción del problema y su solución software
+2. [Determinación de necesidades](#2-determinación-de-necesidades)  
+   - [2.1 Requisitos funcionales](#21-requisitos-funcionales)  
+   - [2.2 Exploración de antecedentes](#22-exploración-de-antecedentes)  
 
-### Personas y roles del proyecto
+3. [User Story Mapping y Backlog del Producto](#3-user-story-mapping-y-backlog-del-producto)  
+   - [3.1 Story Mapping](#31-story-mapping)  
+   - [3.2 Backlog](#32-backlog)  
+   - [3.3 Sprint 1 Planning](#33-sprint-1-planning)  
 
-### Público objetivo y contexto
+4. [Diseño de la Arquitectura](#4-diseño-de-la-arquitectura)  
+   - [4.1 Alcance](#41-alcance)  
+   - [4.2 Dimensiones del sistema y Requisitos no funcionales](#42-dimensiones-del-sistema-y-requisitos-no-funcionales)  
+   - [4.3 Modelado del dominio](#43-modelado-del-dominio)  
+   - [4.4 Descripción de los componentes](#44-descripción-de-los-componentes)  
+   - [4.5 Diagrama de componentes del sistema](#45-diagrama-de-componentes-del-sistema)  
 
-### Descripción del proceso de interacción
+5. [Diseño de Interfaces](#5-diseño-de-interfaces)  
+   - [5.1 Prototipo](#51-prototipo)  
+   - [5.2 Prueba de prototipo](#52-prueba-de-prototipo)  
 
-### Glosario de términos
-
-## 2. Determinación de necesidades
-
-### Requisitos funcionales
-
-### Exploración de antecedentes
-
-## 3. User Story Mapping y Backlog del Producto
-
-### Story Mapping
-
-### Backlog
-
-### Sprint 1 Planning
-
-## 4. Diseño de la Arquitectura
-
-### Alcance
-
-### Dimensiones del sistema y Requisitos no funcionales
-
-### Modelado del dominio
-
-### Descripción de los componentes
-
-### Diagrama de componentes del sistema
-
-## 5. Diseño de Interfaces
-
-### Prototipo
-
-### Prueba de prototipo
 
 
 
