@@ -1,3 +1,53 @@
+## 1. Generalidades del Proyecto
+
+### Descripción del problema y su solución software
+
+### Personas y roles del proyecto
+
+### Público objetivo y contexto
+
+### Descripción del proceso de interacción
+
+### Glosario de términos
+
+## 2. Determinación de necesidades
+
+### Requisitos funcionales
+
+### Exploración de antecedentes
+
+## 3. User Story Mapping y Backlog del Producto
+
+### Story Mapping
+
+### Backlog
+
+### Sprint 1 Planning
+
+## 4. Diseño de la Arquitectura
+
+### Alcance
+
+### Dimensiones del sistema y Requisitos no funcionales
+
+### Modelado del dominio
+
+### Descripción de los componentes
+
+### Diagrama de componentes del sistema
+
+## 5. Diseño de Interfaces
+
+### Prototipo
+
+### Prueba de prototipo
+
+
+
+
+
+
+
 # 1. Acuerdos con el cliente.
 Durante la reunión inicial sostenida con el cliente, se definieron los siguientes acuerdos para garantizar una adecuada ejecución del proyecto y mantener una comunicación fluida entre ambas partes:
 
