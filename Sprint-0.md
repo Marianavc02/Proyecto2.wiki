@@ -82,7 +82,7 @@ Se acuerda que toda la propiedad intelectual generada durante el desarrollo del 
 
 Sin embargo, el equipo podrá hacer mención del proyecto de forma general como parte de su experiencia profesional o académica, indicando únicamente el nombre del cliente, el tipo de solución desarrollada y su rol en el equipo, sin revelar detalles técnicos, comerciales ni información confidencial.
 
-# f. Evidencias de las ceremonias.
+- Evidencias de las ceremonias.
 
 Todas las evidencias y registros detallados de las reuniones semanales (weekly) podrán ser consultados en el siguiente enlace del repositorio del proyecto:
 
@@ -155,7 +155,7 @@ Identifique e incluya una definición de los conceptos, términos o expresiones 
 # 2. Determinación de necesidades
 ### 2.1 Requisitos funcionales 
 
-###2.2 Exploración de antecedentes 
+### 2.2 Exploración de antecedentes 
 Estas con algunos de los istemas que encontramos con similitud a lo requerido 
 <h1>Comparativa de Plataformas de Beneficios para Empleados</h1>
 
