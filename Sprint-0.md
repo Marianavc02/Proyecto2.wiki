@@ -206,7 +206,7 @@ Estas con algunos de los istemas que encontramos con similitud a lo requerido
 </table>
 
 
-# 3. User Story Mapping y Backlog del Producto](#3-user-story-mapping-y-backlog-del-producto)  
+# 3. User Story Mapping y Backlog del Producto  
 ### 3.1 Story Mapping 
 ### 3.2 Backlog
 ### 3.3 Sprint 1 Planning
