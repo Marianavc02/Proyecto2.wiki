@@ -57,7 +57,7 @@ Esta solución busca optimizar la experiencia del usuario, reducir errores y aut
 
 ---
 
-- Acuerdos con el cliente.
+Acuerdos con el cliente.
 Durante la reunión inicial sostenida con el cliente, se definieron los siguientes acuerdos para garantizar una adecuada ejecución del proyecto y mantener una comunicación fluida entre ambas partes:
 
 **a. Acuerdo de confidencialidad:**
