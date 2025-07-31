@@ -206,10 +206,10 @@ Estas con algunos de los istemas que encontramos con similitud a lo requerido
 </table>
 
 
-## Sección 3
-### 3.8 Story Mapping 
-### 3.9 Backlog
-### 3.10 Sprint 1 Planning
+# 3. User Story Mapping y Backlog del Producto](#3-user-story-mapping-y-backlog-del-producto)  
+### 3.1 Story Mapping 
+### 3.2 Backlog
+### 3.3 Sprint 1 Planning
 
 # 4. Diseño de la arquitectura.
 ### 4.1 Alcance
