@@ -141,9 +141,9 @@ Por otro lado, Valeria, una empleada interesada en acceder al beneficio (tal com
 
 <img width="1024" height="768" alt="Mapa empatía Empleado" src="https://github.com/user-attachments/assets/61b73509-64e4-4a0f-9319-93dd1909abb3" />
 
-----
-RECOMENDACIÓN: Elaborar un diagrama de contexto.
-----
+### Diagrama de contexto.
+<img width="966" height="622" alt="image" src="https://github.com/user-attachments/assets/432b9d93-df15-4bd0-b842-41cc60f119cd" />
+
 ###  1.4 Descripción del proceso de interacción
 
 Una descripción textual o a través de un diagrama de flujo que demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.
