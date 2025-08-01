@@ -15,6 +15,8 @@ Asignamos responsabilidades específicas a cada integrante, establecimos una fec
 
 # Weekly 2 -Semana 3
 
-Durante esta semana llevamos a cabo una segunda reunión grupal en la cual logramos avances importantes para el proyecto. Trabajamos en la definición de los requsiitos funcionales, elaboramos el user story mapping y establecimos las bases principales para el desarrollo. Además, comenzamos a diseñar los primeros mockups, guiándonos por la infromación recopilada en la reunión previa con el cliente. También compartimos los avances individuales realizados hasta el momento realizando ajustes y mejoras a estos avances. 
+Durante esta semana llevamos a cabo una segunda reunión grupal en la cual logramos avances importantes para el proyecto. Trabajamos en la definición de los requsiitos funcionales, elaboramos el user story mapping y establecimos las bases principales para el desarrollo. Además, comenzamos a diseñar los primeros mockups, guiándonos por la infromación recopilada en la reunión previa con el cliente. También compartimos los avances individuales realizados hasta el momento realizando ajustes y mejoras a estos avances.
+
+**Evidencias:**
 
 <img width="677" height="437" alt="image" src="https://github.com/user-attachments/assets/e61b4b72-ce39-4d74-bd70-5a591f84d922" />
