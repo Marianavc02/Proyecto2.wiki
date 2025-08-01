@@ -55,6 +55,10 @@ Desde el lado administrativo, la plataforma permitirá:
 
 Esta solución busca optimizar la experiencia del usuario, reducir errores y automatizar tareas que actualmente consumen mucho tiempo, brindando una herramienta más eficiente y escalable tanto para empleados como para el área administrativa.
 
+
+**Diagrama de Arquitectura:**
+![User Story Map](https://github.com/user-attachments/assets/b35c1e68-07cc-4bed-92a4-18a4db5e86fa)
+
 ---
 
 ### Acuerdos con el cliente.
