@@ -212,6 +212,10 @@ Estas con algunos de los istemas que encontramos con similitud a lo requerido
 
 # 3. User Story Mapping y Backlog del Producto  
 ### 3.1 Story Mapping 
+
+![User Story Map](https://github.com/user-attachments/assets/be71d412-a03b-4fd4-a168-996a95bf14ed)
+
+
 ### 3.2 Backlog
 ### 3.3 Sprint 1 Planning
 
