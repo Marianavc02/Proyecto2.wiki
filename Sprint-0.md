@@ -154,7 +154,92 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
 
 
 ### 1.5 Glosario de términos
-Identifique e incluya una definición de los conceptos, términos o expresiones particulares al problema.
+- **Catálogo de productos**: Conjunto de herramientas disponibles para los empleados, organizado por nombre, imagen, referencia, código de barras, precio y cantidad mínima. Originalmente compartido en un archivo Excel.
+
+- **Formulario de solicitud**: Herramienta digital usada por los empleados para ingresar sus datos personales y los códigos de los productos que desean adquirir. Inicialmente implementado con Microsoft Forms.
+
+- **Reglas de negocio**: Conjunto de condiciones preestablecidas que regulan cómo deben procesarse los pedidos (ej. máximo de productos por pedido, referencias distintas, compras colectivas).
+
+- **Compra colectiva**: Modalidad de pedido que requiere que un número mínimo de empleados soliciten un mismo producto para que el pedido sea procesado.
+
+- **Plataforma web centralizada**: Solución digital propuesta que integra en un solo sistema todas las funcionalidades del proceso de solicitud, revisión y aprobación de productos.
+
+- **Catálogo interactivo**: Versión digital del catálogo que permite buscar y filtrar herramientas por características específicas como nombre, tipo o marca.
+
+- **Carrito de compras**: Funcionalidad de la plataforma donde los empleados pueden agregar productos de interés antes de confirmar su pedido.
+
+- **Panel administrativo**: Interfaz interna destinada al personal encargado de revisar, aprobar o rechazar pedidos, y generar reportes.
+
+- **Autenticación**: Proceso de verificación de identidad de los empleados, que permite el acceso seguro al sistema mediante correo y contraseña.
+
+- **Microsoft Authenticator**: Aplicación usada para implementar autenticación segura en la plataforma, añadiendo una capa adicional de seguridad.
+
+- **Reporte de pedidos**: Documentos generados por el sistema que resumen los pedidos por usuario, producto o fechas, útiles para la gestión contable y administrativa.
+
+- **Deducción por nómina**: Método mediante el cual se descuenta el valor del pedido directamente del salario del empleado.
+
+- **Arquitectura del sistema**: Estructura técnica del software que incluye los componentes frontend, backend, base de datos y módulos adicionales.
+
+- **Frontend**: Parte visual de la plataforma con la que interactúan los usuarios. Desarrollada con HTML5, CSS3 y Bootstrap 5.
+
+- **Backend**: Lógica del servidor y procesamiento de datos, implementada con Django (Python).
+
+- **PostgreSQL**: Sistema de gestión de base de datos utilizado para almacenar usuarios, productos, pedidos e historial.
+
+- **Power Automate**: Herramienta de Microsoft utilizada para automatizar tareas como el envío de notificaciones por correo electrónico.
+
+- **Sprint Planning**: Actividad de planificación de trabajo ágil, donde se definen tareas y objetivos para un periodo de desarrollo (Sprint).
+
+- **User Story Mapping**: Técnica de visualización que permite organizar las funcionalidades del sistema según el recorrido del usuario y sus necesidades.
+
+- **Scrum Master**: Rol dentro del equipo de desarrollo encargado de facilitar el cumplimiento de la metodología ágil Scrum y eliminar obstáculos para el equipo.
+
+- **Tester**: Persona encargada de verificar el correcto funcionamiento del sistema, detectar errores y validar que se cumplan los requisitos.
+
+- **Prototipo**: Representación visual preliminar de la plataforma, usada para validar la experiencia del usuario antes de la implementación final.
+
+- **Django**: Framework de desarrollo web en Python utilizado para crear el backend del sistema. Facilita la gestión de rutas, vistas, lógica de negocio y conexión con bases de datos.
+
+- **Bootstrap 5**: Framework de diseño frontend que permite construir interfaces gráficas responsivas y modernas con HTML, CSS y JavaScript.
+
+- **HTML5**: Lenguaje de marcado estándar utilizado para estructurar el contenido de páginas web.
+
+- **CSS3**: Lenguaje de hojas de estilo que define la presentación visual del contenido HTML, como colores, fuentes y diseño.
+
+- **JavaScript (JS)**: Lenguaje de programación que permite añadir interactividad a las páginas web, como la actualización dinámica del carrito de pedidos.
+
+- **PostgreSQL**: Sistema de gestión de base de datos relacional, robusto y de código abierto, usado para almacenar de manera estructurada la información de usuarios, productos y pedidos.
+
+- **Django Admin**: Interfaz administrativa automática generada por Django que permite gestionar modelos de datos como productos, usuarios y pedidos.
+
+- **CRUD (Create, Read, Update, Delete)**: Conjunto de operaciones básicas que se pueden realizar sobre los datos: crear, leer, actualizar y eliminar registros.
+
+- **API (Application Programming Interface)**: Conjunto de reglas que permiten que diferentes sistemas se comuniquen entre sí. En el proyecto se utiliza para conectar el frontend con el backend.
+
+- **Autenticación segura**: Proceso técnico que garantiza que solo los usuarios autorizados puedan acceder a ciertas funcionalidades del sistema.
+
+- **Microsoft Teams**: Plataforma de colaboración utilizada como canal de comunicación oficial durante el desarrollo del proyecto.
+
+- **Correo SMTP**: Protocolo estándar de envío de correos electrónicos. Usado en el sistema para enviar notificaciones a los empleados.
+
+- **Power Automate**: Servicio de Microsoft que permite automatizar flujos de trabajo, como enviar correos automáticos cuando se aprueba un pedido.
+
+- **Hosting en AWS**: Servicio en la nube de Amazon utilizado para desplegar y escalar la plataforma, garantizando disponibilidad y rendimiento.
+
+- **Control de versiones con GitHub**: Herramienta para gestionar el historial de cambios en el código fuente del proyecto, facilitando la colaboración entre los desarrolladores.
+
+- **Recomendador (IA)**: Módulo propuesto basado en inteligencia artificial (OpenAI o Gemini) que podría sugerir productos a los empleados según sus preferencias o historial.
+
+- **Diagrama de arquitectura**: Representación gráfica de los componentes del sistema y su interacción. Útil para entender la estructura general del software.
+
+- **Microservicios**: Enfoque de arquitectura en el que el sistema está compuesto por pequeños servicios independientes que se comunican entre sí, mejorando la escalabilidad.
+
+- **Encriptación de contraseñas (bcrypt/Argon2)**: Técnicas para almacenar contraseñas de forma segura en la base de datos, protegiendo los datos de los usuarios en caso de filtraciones.
+
+- **TLS (Transport Layer Security)**: Protocolo de seguridad para cifrar la comunicación entre el cliente y el servidor, garantizando confidencialidad de los datos.
+
+- **SaaS (Software as a Service)**: Modelo de negocio en el cual el software se ofrece como un servicio en la nube accesible mediante suscripción.
+
 
 
 # 2. Determinación de necesidades
