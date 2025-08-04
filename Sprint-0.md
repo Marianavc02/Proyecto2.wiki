@@ -557,6 +557,7 @@ El backlog propuesto para el proyecto puede ser encontrado en el enlace a contin
 # 4. Diseño de la arquitectura.
 ### 4.1 Alcance
 ### 4.2 Dimensiones del sistema y Requisitos no funcionales
+
 <table border="1" cellpadding="8" cellspacing="0">
   <thead>
     <tr>
@@ -603,6 +604,7 @@ El backlog propuesto para el proyecto puede ser encontrado en el enlace a contin
     </tr>
   </tbody>
 </table>
+
 
 ### 4.3 Modelado del dominio
 <img width="1074" height="692" alt="image" src="https://github.com/user-attachments/assets/838e934e-22ba-4e13-b638-19210b3b947c" />
