@@ -557,6 +557,53 @@ El backlog propuesto para el proyecto puede ser encontrado en el enlace a contin
 # 4. Diseño de la arquitectura.
 ### 4.1 Alcance
 ### 4.2 Dimensiones del sistema y Requisitos no funcionales
+<table border="1" cellpadding="8" cellspacing="0">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Nombre del Requisito No Funcional</th>
+      <th>Descripción</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Soporte para múltiples usuarios simultáneos</td>
+      <td>El sistema debe soportar al menos 400 usuarios conectados simultáneamente sin afectar el rendimiento.</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Interfaz comprensible</td>
+      <td>La interfaz debe ser fácil de entender para usuarios sin experiencia técnica, con iconos claros y textos explicativos.</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Facilidad en el proceso de compra</td>
+      <td>El usuario debe poder completar una compra en no más de 5 pasos desde la selección del producto hasta la confirmación.</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Compatibilidad con dispositivos</td>
+      <td>La aplicación debe ser completamente funcional tanto en dispositivos móviles (celulares y tabletas) como en computadores de escritorio.</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Manual de usuario</td>
+      <td>El sistema debe contar con un manual de usuario accesible desde el menú principal, con instrucciones claras sobre el uso de las funcionalidades.</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Sección de ayuda</td>
+      <td>Debe existir una sección de ayuda dentro del sistema que permita resolver dudas frecuentes y brindar soporte básico.</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Tiempo de carga de productos</td>
+      <td>La lista de productos debe cargarse completamente en menos de 2 segundos bajo condiciones normales de red.</td>
+    </tr>
+  </tbody>
+</table>
+
 ### 4.3 Modelado del dominio
 <img width="1074" height="692" alt="image" src="https://github.com/user-attachments/assets/838e934e-22ba-4e13-b638-19210b3b947c" />
 
