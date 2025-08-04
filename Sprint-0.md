@@ -246,6 +246,247 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
 
 # 2. Determinación de necesidades
 ### 2.1 Requisitos funcionales 
+<table border="1" cellpadding="8" cellspacing="0">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Nombre</th>
+      <th>Requisito</th>
+      <th>Criterios de Aceptación</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Visualización de productos</td>
+      <td>El sistema debe permitir a cualquier usuario visualizar la lista completa de productos disponibles.</td>
+      <td>
+        • Se muestra una lista con todos los productos disponibles en la base de datos.<br>
+        • Cada producto incluye nombre, imagen y precio.<br>
+        • El listado es accesible sin necesidad de iniciar sesión.
+      </td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Visualización de detalles de producto</td>
+      <td>El sistema debe permitir a los usuarios visualizar los detalles de un producto al hacer clic sobre él.</td>
+      <td>
+        • Se muestra una página con el nombre, imagen, descripción, precio y estado del pedido mínimo del producto seleccionado.<br>
+        • El enlace desde la lista de productos redirige correctamente a la página de detalles.
+      </td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Filtrado de productos por marca</td>
+      <td>El sistema debe permitir a los usuarios filtrar los productos por marca.</td>
+      <td>
+        • Existe un menú desplegable o filtro para seleccionar la marca.<br>
+        • Al seleccionar una marca, se muestran solo los productos correspondientes a esa marca.<br>
+        • El filtro es aplicable desde la vista general de productos.
+      </td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Autenticación de usuarios con 2FA</td>
+      <td>El sistema debe permitir el inicio de sesión a los usuarios mediante autenticación con dos factores (2FA).</td>
+      <td>
+        • El usuario debe ingresar credenciales válidas (usuario y contraseña).<br>
+        • Después, debe validar un segundo factor (por ejemplo, código enviado al correo o app).<br>
+        • Si ambas validaciones son exitosas, el usuario accede al sistema.
+      </td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Registro de cuentas por parte del administrador</td>
+      <td>El sistema debe permitir al administrador registrar nuevas cuentas de usuario.</td>
+      <td>
+        • Existe una vista exclusiva para el administrador con un formulario de registro.<br>
+        • El administrador puede registrar al menos nombre, correo y rol del nuevo usuario.<br>
+        • Se muestra confirmación de registro exitoso.
+      </td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Ingreso del administrador</td>
+      <td>El sistema debe permitir el ingreso exclusivo del administrador mediante autenticación.</td>
+      <td>
+        • El administrador accede usando sus credenciales.<br>
+        • Se verifica el rol del usuario y se permite el acceso solo si es administrador.<br>
+        • Redirección a la vista de administración al iniciar sesión.
+      </td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Carga de empleados desde Excel</td>
+      <td>El sistema debe permitir al administrador cargar datos de empleados mediante archivos Excel.</td>
+      <td>
+        • Se acepta archivos .xlsx con formato predeterminado.<br>
+        • Los datos se almacenan correctamente en la base de datos.<br>
+        • Se muestran errores si el formato del archivo es incorrecto.
+      </td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Carga de productos desde Excel</td>
+      <td>El sistema debe permitir al administrador cargar productos desde archivos Excel.</td>
+      <td>
+        • El sistema valida la estructura del archivo.<br>
+        • Se insertan correctamente los productos nuevos o se actualizan si ya existen.<br>
+        • Se genera una notificación de éxito o errores detectados.
+      </td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Exportación de informes a Excel</td>
+      <td>El sistema debe permitir exportar informes en formato Excel.</td>
+      <td>
+        • El administrador puede seleccionar el tipo de informe (productos, empleados, etc.).<br>
+        • El sistema genera un archivo .xlsx con los datos solicitados.<br>
+        • El archivo puede ser descargado directamente desde la interfaz.
+      </td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Búsqueda general de productos</td>
+      <td>El sistema debe permitir a los usuarios buscar productos por nombre o palabra clave.</td>
+      <td>
+        • El usuario introduce una palabra clave en una barra de búsqueda.<br>
+        • Se muestra una lista de productos que coinciden parcial o totalmente.<br>
+        • La búsqueda es sensible a mayúsculas y minúsculas.
+      </td>
+    </tr>
+    <tr>
+    <td>11</td>
+    <td>Búsqueda con filtros</td>
+    <td>El sistema debe permitir a los usuarios realizar búsquedas de productos aplicando filtros como marca o precio.</td>
+    <td>
+      • Se permite combinar varios filtros (marca, rango de precio, categoría, etc.).<br>
+      • El sistema actualiza la lista de productos en tiempo real o tras aplicar los filtros.<br>
+      • Se muestra un mensaje si no hay resultados.
+    </td>
+  </tr>
+  <tr>
+    <td>12</td>
+    <td>Agregar productos al carrito (máximo 5)</td>
+    <td>El sistema debe permitir a los usuarios agregar productos al carrito, con un máximo de cinco productos.</td>
+    <td>
+      • El usuario puede agregar productos desde la lista o detalles.<br>
+      • El sistema impide agregar más de cinco productos.<br>
+      • Se muestra un mensaje de advertencia si se supera el límite.
+    </td>
+  </tr>
+  <tr>
+    <td>13</td>
+    <td>Eliminar productos del carrito</td>
+    <td>El sistema debe permitir a los usuarios eliminar productos del carrito.</td>
+    <td>
+      • Junto a cada producto en el carrito hay un botón de "Eliminar".<br>
+      • Al hacer clic, el producto se elimina del carrito y se actualiza la vista.<br>
+      • Se muestra un mensaje de confirmación o alerta si el carrito queda vacío.
+    </td>
+  </tr>
+  <tr>
+    <td>14</td>
+    <td>Acceso al carrito</td>
+    <td>El sistema debe permitir a los usuarios acceder y visualizar su carrito de productos.</td>
+    <td>
+      • El usuario puede acceder al carrito desde cualquier vista mediante un botón o enlace.<br>
+      • El carrito muestra los productos agregados, cantidades y subtotal.
+    </td>
+  </tr>
+  <tr>
+    <td>15</td>
+    <td>Programación de fechas por el administrador</td>
+    <td>El sistema debe permitir al administrador programar fechas importantes para la campaña (inicio, fin, etc.).</td>
+    <td>
+      • El administrador accede a un formulario para definir fechas.<br>
+      • El sistema valida que la fecha de fin sea posterior a la de inicio.<br>
+      • Se almacena la configuración en la base de datos.
+    </td>
+  </tr>
+  <tr>
+    <td>16</td>
+    <td>Programar disponibilidad de la página</td>
+    <td>El sistema debe permitir al administrador establecer la duración de disponibilidad de la página.</td>
+    <td>
+      • Se muestra una opción para definir intervalo de disponibilidad.<br>
+      • El sistema restringe el acceso fuera de ese intervalo, mostrando un mensaje.<br>
+      • Se notifica al usuario el período de disponibilidad en la interfaz.
+    </td>
+  </tr>
+  <tr>
+    <td>17</td>
+    <td>Mensaje de pedido mínimo en el carrito</td>
+    <td>El sistema debe mostrar un mensaje al usuario si el pedido en el carrito no cumple con un monto mínimo requerido.</td>
+    <td>
+      • Se muestra automáticamente un mensaje si el valor total no alcanza el mínimo.<br>
+      • El mensaje incluye el monto faltante para cumplir el mínimo.<br>
+      • No se permite finalizar el pedido hasta cumplir el monto.
+    </td>
+  </tr>
+  <tr>
+    <td>18</td>
+    <td>Notificación del estado de pedido al final de la campaña</td>
+    <td>El sistema debe notificar al usuario el estado de su pedido una vez finalice la campaña.</td>
+    <td>
+      • El sistema envía una notificación (correo o interna) con el estado del pedido.<br>
+      • La notificación se activa automáticamente al finalizar la campaña.<br>
+      • El usuario puede consultar el estado también desde su perfil.
+    </td>
+  </tr>
+  <tr>
+    <td>19</td>
+    <td>Mostrar estado mínimo del pedido en detalles de producto</td>
+    <td>El sistema debe mostrar el estado del cumplimiento del pedido mínimo en los detalles del producto.</td>
+    <td>
+      • En la página del producto se muestra cuántas unidades han sido solicitadas.<br>
+      • Se indica si ya se cumplió el mínimo requerido o cuánto falta.<br>
+      • La información se actualiza en tiempo real o periódicamente.
+    </td>
+  </tr>
+  <tr>
+    <td>20</td>
+    <td>Reportes por producto para el administrador</td>
+    <td>El sistema debe permitir al administrador visualizar reportes detallados por producto.</td>
+    <td>
+      • Se presenta un listado con métricas como total de pedidos, estado del mínimo, etc.<br>
+      • Se puede exportar el reporte en Excel.<br>
+      • Los datos se actualizan diariamente o al cierre de la campaña.
+    </td>
+  </tr>
+  <tr>
+    <td>21</td>
+    <td>Reportes por empleado para el administrador</td>
+    <td>El sistema debe permitir al administrador visualizar reportes detallados por empleado.</td>
+    <td>
+      • Se muestra el desempeño de cada empleado (ventas, cumplimiento, etc.).<br>
+      • Se puede seleccionar un empleado específico para ver su reporte.<br>
+      • El reporte es exportable a Excel.
+    </td>
+  </tr>
+  <tr>
+    <td>22</td>
+    <td>Búsqueda en reportes por el administrador</td>
+    <td>El sistema debe permitir al administrador realizar búsquedas dentro de los reportes.</td>
+    <td>
+      • Existe un campo de búsqueda en la vista de reportes.<br>
+      • Se pueden buscar productos o empleados por nombre o ID.<br>
+      • La búsqueda filtra dinámicamente los resultados.
+    </td>
+  </tr>
+  <tr>
+    <td>23</td>
+    <td>Cálculo de nómina para asegurar salario mínimo</td>
+    <td>El sistema debe calcular automáticamente la nómina de cada empleado y verificar que se cumpla el salario mínimo legal vigente.</td>
+    <td>
+      • El cálculo considera ventas u otras métricas establecidas.<br>
+      • Se genera una alerta si algún empleado no cumple con el mínimo legal.<br>
+      • El administrador puede revisar los cálculos y exportarlos.
+    </td>
+  </tr>
+  </tbody>
+</table>
+
 
 ### 2.2 Exploración de antecedentes 
 Estas con algunos de los istemas que encontramos con similitud a lo requerido 
