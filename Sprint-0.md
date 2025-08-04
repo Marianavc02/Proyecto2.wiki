@@ -556,54 +556,66 @@ El backlog propuesto para el proyecto puede ser encontrado en el enlace a contin
 
 # 4. Diseño de la arquitectura.
 ### 4.1 Alcance
+
+# Alcance del MVP
+
+El MVP (Producto Mínimo Viable) del sistema consistirá en una aplicación web empresarial cerrada, diseñada para facilitar la venta interna de productos a empleados a precio de fabricación, durante campañas temporales definidas por la empresa.
+
+## Funcionalidades mínimas del MVP
+
+El MVP incluirá al menos 20 de los 23 requisitos funcionales definidos, distribuidos en 3 sprints, priorizando aquellos directamente relacionados con:
+
+- Visualización y filtrado de productos
+- Gestión del carrito con restricciones de compra
+- Control de acceso seguro (solo usuarios autorizados)
+- Subida de productos y empleados desde archivos Excel
+- Generación de reportes y control de nómina
+- Fechas de inicio y duración de campañas
+
+Si durante el desarrollo alguna funcionalidad prioritaria no puede ser completada en su sprint, será trasladada al siguiente, y funcionalidades menos críticas podrán ser descartadas.
+
+---
+
+
 ### 4.2 Dimensiones del sistema y Requisitos no funcionales
 
-<table border="1" cellpadding="8" cellspacing="0">
-  <thead>
-    <tr>
-      <th>#</th>
-      <th>Nombre del Requisito No Funcional</th>
-      <th>Descripción</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>1</td>
-      <td>Soporte para múltiples usuarios simultáneos</td>
-      <td>El sistema debe soportar al menos 400 usuarios conectados simultáneamente sin afectar el rendimiento.</td>
-    </tr>
-    <tr>
-      <td>2</td>
-      <td>Interfaz comprensible</td>
-      <td>La interfaz debe ser fácil de entender para usuarios sin experiencia técnica, con iconos claros y textos explicativos.</td>
-    </tr>
-    <tr>
-      <td>3</td>
-      <td>Facilidad en el proceso de compra</td>
-      <td>El usuario debe poder completar una compra en no más de 5 pasos desde la selección del producto hasta la confirmación.</td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>Compatibilidad con dispositivos</td>
-      <td>La aplicación debe ser completamente funcional tanto en dispositivos móviles (celulares y tabletas) como en computadores de escritorio.</td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>Manual de usuario</td>
-      <td>El sistema debe contar con un manual de usuario accesible desde el menú principal, con instrucciones claras sobre el uso de las funcionalidades.</td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>Sección de ayuda</td>
-      <td>Debe existir una sección de ayuda dentro del sistema que permita resolver dudas frecuentes y brindar soporte básico.</td>
-    </tr>
-    <tr>
-      <td>7</td>
-      <td>Tiempo de carga de productos</td>
-      <td>La lista de productos debe cargarse completamente en menos de 2 segundos bajo condiciones normales de red.</td>
-    </tr>
-  </tbody>
-</table>
+# Dimensiones del sistema y requisitos no funcionales
+
+A continuación, se describen las principales dimensiones y consideraciones técnicas que deben guiar el diseño del sistema:
+
+## Dimensiones clave
+
+- **Usuarios esperados:** Aprox. 400 empleados habilitados para usar la plataforma.
+- **Administradores:** 1 a 3 usuarios con permisos especiales.
+- **Disponibilidad:** Solo durante campañas (3 a 7 días), con baja actividad fuera de campaña.
+- **Picos de concurrencia:** Se espera entre 50 y 100 usuarios concurrentes en momentos clave.
+- **Peticiones por segundo:** Estimadas entre 10 y 30 durante horas pico.
+- **Tiempo máximo de respuesta aceptable:** < 2 segundos por solicitud.
+
+---
+
+# Requisitos No Funcionales
+
+| Nº | Nombre                                         | Descripción                                                                 |
+|----|-----------------------------------------------|-----------------------------------------------------------------------------|
+| 1  | Soporte para múltiples usuarios simultáneos    | El sistema debe soportar al menos 400 usuarios conectados simultáneamente sin afectar el rendimiento. |
+| 2  | Interfaz comprensible                          | La interfaz debe ser fácil de entender para usuarios sin experiencia técnica, con iconos claros y textos explicativos. |
+| 3  | Compatibilidad con dispositivos                | La aplicación debe ser completamente funcional tanto en dispositivos móviles (celulares y tabletas) como en computadores de escritorio. |
+| 4  | Sección de ayuda                               | Debe existir una sección de ayuda dentro del sistema que permita resolver dudas frecuentes y brindar soporte básico. |
+| 5  | Tiempo de carga de productos                   | La lista de productos debe cargarse completamente en menos de 2 segundos bajo condiciones normales de red. |
+| 6  | Autenticación segura                           | El sistema debe usar Microsoft Authenticator y cuentas de Outlook para verificar la identidad de los usuarios. No se permite el registro libre. |
+| 7  | Control de acceso por roles                    | El sistema debe restringir funcionalidades según el rol del usuario (administrador o empleado). |
+| 8 | Protección de datos                            | Toda la información debe ser cifrada en tránsito (HTTPS) y en reposo. |
+| 9 | Validación de condiciones de negocio           | El sistema debe evitar que un usuario agregue productos si con ello su salario baja del mínimo legal vigente. |
+| 10 | Accesibilidad básica                           | El sistema debe cumplir con WCAG 2.1 nivel AA para accesibilidad mínima. |
+| 11 | Usabilidad en campañas                         | Los mensajes deben ser claros cuando no se cumple el pedido mínimo o el salario mínimo. |
+| 12 | Automatización de campañas                     | El sistema debe activar y desactivar automáticamente las campañas según las fechas configuradas por el administrador. |
+| 13 | Exportación de reportes                        | El sistema debe permitir exportar reportes de empleados y productos en formato Excel. |
+| 14 | Disponibilidad durante campañas                | El sistema debe garantizar una disponibilidad del 99.9% durante las campañas activas. |
+| 15 | Rendimiento bajo carga                         | El sistema debe mantener un tiempo de respuesta inferior a 2 segundos con hasta 100 usuarios concurrentes. |
+| 16 | Escalabilidad mínima                           | La arquitectura debe permitir escalar vertical u horizontalmente en caso de que se extienda el uso. |
+
+---
 
 
 ### 4.3 Modelado del dominio
