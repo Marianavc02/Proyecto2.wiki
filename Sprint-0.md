@@ -549,6 +549,9 @@ Estas con algunos de los istemas que encontramos con similitud a lo requerido
 
 
 ### 3.2 Backlog
+
+El backlog propuesto para el proyecto puede ser encontrado en el enlace a continuación:
+[Backlog](https://github.com/users/Marianavc02/projects/6)
 ### 3.3 Sprint 1 Planning
 
 # 4. Diseño de la arquitectura.
