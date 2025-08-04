@@ -57,6 +57,8 @@ Esta solución busca optimizar la experiencia del usuario, reducir errores y aut
 
 
 **Diagrama de arquitectura:**
+![DiagramaDeArquitectura](https://github.com/user-attachments/assets/cbc8175e-de2e-4107-8b21-2cbc6e62ca7a)
+
 
 
 ---
