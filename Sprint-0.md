@@ -258,7 +258,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
   <tbody>
     <tr>
       <td>1</td>
-      <td>Visualización de productos</td>
+      <td>Visualizar productos</td>
       <td>El sistema debe permitir a cualquier usuario visualizar la lista completa de productos disponibles.</td>
       <td>
         • Se muestra una lista con todos los productos disponibles en la base de datos.<br>
@@ -268,7 +268,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
     </tr>
     <tr>
       <td>2</td>
-      <td>Visualización de detalles de producto</td>
+      <td>Visualizar detalles de producto</td>
       <td>El sistema debe permitir a los usuarios visualizar los detalles de un producto al hacer clic sobre él.</td>
       <td>
         • Se muestra una página con el nombre, imagen, descripción, precio y estado del pedido mínimo del producto seleccionado.<br>
@@ -277,7 +277,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
     </tr>
     <tr>
       <td>3</td>
-      <td>Filtrado de productos por marca</td>
+      <td>Filtrar productos por marca</td>
       <td>El sistema debe permitir a los usuarios filtrar los productos por marca.</td>
       <td>
         • Existe un menú desplegable o filtro para seleccionar la marca.<br>
@@ -287,7 +287,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
     </tr>
     <tr>
       <td>4</td>
-      <td>Autenticación de usuarios con 2FA</td>
+      <td>Autenticar usuarios</td>
       <td>El sistema debe permitir el inicio de sesión a los usuarios mediante autenticación con dos factores (2FA).</td>
       <td>
         • El usuario debe ingresar credenciales válidas (usuario y contraseña).<br>
@@ -297,7 +297,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
     </tr>
     <tr>
       <td>5</td>
-      <td>Registro de cuentas por parte del administrador</td>
+      <td>Registrar cuentas</td>
       <td>El sistema debe permitir al administrador registrar nuevas cuentas de usuario.</td>
       <td>
         • Existe una vista exclusiva para el administrador con un formulario de registro.<br>
@@ -307,7 +307,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
     </tr>
     <tr>
       <td>6</td>
-      <td>Ingreso del administrador</td>
+      <td>Ingresar como administrador</td>
       <td>El sistema debe permitir el ingreso exclusivo del administrador mediante autenticación.</td>
       <td>
         • El administrador accede usando sus credenciales.<br>
@@ -317,7 +317,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
     </tr>
     <tr>
       <td>7</td>
-      <td>Carga de empleados desde Excel</td>
+      <td>Cargar empleados</td>
       <td>El sistema debe permitir al administrador cargar datos de empleados mediante archivos Excel.</td>
       <td>
         • Se acepta archivos .xlsx con formato predeterminado.<br>
@@ -327,7 +327,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
     </tr>
     <tr>
       <td>8</td>
-      <td>Carga de productos desde Excel</td>
+      <td>Cargar productos</td>
       <td>El sistema debe permitir al administrador cargar productos desde archivos Excel.</td>
       <td>
         • El sistema valida la estructura del archivo.<br>
@@ -337,7 +337,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
     </tr>
     <tr>
       <td>9</td>
-      <td>Exportación de informes a Excel</td>
+      <td>Exportar informes</td>
       <td>El sistema debe permitir exportar informes en formato Excel.</td>
       <td>
         • El administrador puede seleccionar el tipo de informe (productos, empleados, etc.).<br>
@@ -347,7 +347,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
     </tr>
     <tr>
       <td>10</td>
-      <td>Búsqueda general de productos</td>
+      <td>Permitir Búsqueda general</td>
       <td>El sistema debe permitir a los usuarios buscar productos por nombre o palabra clave.</td>
       <td>
         • El usuario introduce una palabra clave en una barra de búsqueda.<br>
@@ -357,7 +357,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
     </tr>
     <tr>
     <td>11</td>
-    <td>Búsqueda con filtros</td>
+    <td>Permitir Búsqueda con filtros</td>
     <td>El sistema debe permitir a los usuarios realizar búsquedas de productos aplicando filtros como marca o precio.</td>
     <td>
       • Se permite combinar varios filtros (marca, rango de precio, categoría, etc.).<br>
@@ -367,7 +367,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
   </tr>
   <tr>
     <td>12</td>
-    <td>Agregar productos al carrito (máximo 5)</td>
+    <td>Agregar productos al carrito</td>
     <td>El sistema debe permitir a los usuarios agregar productos al carrito, con un máximo de cinco productos.</td>
     <td>
       • El usuario puede agregar productos desde la lista o detalles.<br>
@@ -387,7 +387,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
   </tr>
   <tr>
     <td>14</td>
-    <td>Acceso al carrito</td>
+    <td>Acceder al carrito</td>
     <td>El sistema debe permitir a los usuarios acceder y visualizar su carrito de productos.</td>
     <td>
       • El usuario puede acceder al carrito desde cualquier vista mediante un botón o enlace.<br>
@@ -396,7 +396,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
   </tr>
   <tr>
     <td>15</td>
-    <td>Programación de fechas por el administrador</td>
+    <td>Programar fechas</td>
     <td>El sistema debe permitir al administrador programar fechas importantes para la campaña (inicio, fin, etc.).</td>
     <td>
       • El administrador accede a un formulario para definir fechas.<br>
@@ -416,7 +416,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
   </tr>
   <tr>
     <td>17</td>
-    <td>Mensaje de pedido mínimo en el carrito</td>
+    <td>Visualizar mensaje de pedido mínimo</td>
     <td>El sistema debe mostrar un mensaje al usuario si el pedido en el carrito no cumple con un monto mínimo requerido.</td>
     <td>
       • Se muestra automáticamente un mensaje si el valor total no alcanza el mínimo.<br>
@@ -426,7 +426,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
   </tr>
   <tr>
     <td>18</td>
-    <td>Notificación del estado de pedido al final de la campaña</td>
+    <td>Notificar estado de pedido</td>
     <td>El sistema debe notificar al usuario el estado de su pedido una vez finalice la campaña.</td>
     <td>
       • El sistema envía una notificación (correo o interna) con el estado del pedido.<br>
@@ -436,7 +436,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
   </tr>
   <tr>
     <td>19</td>
-    <td>Mostrar estado mínimo del pedido en detalles de producto</td>
+    <td>Mostrar estado mínimo del pedido</td>
     <td>El sistema debe mostrar el estado del cumplimiento del pedido mínimo en los detalles del producto.</td>
     <td>
       • En la página del producto se muestra cuántas unidades han sido solicitadas.<br>
@@ -446,7 +446,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
   </tr>
   <tr>
     <td>20</td>
-    <td>Reportes por producto para el administrador</td>
+    <td>Mostrar reportes por producto</td>
     <td>El sistema debe permitir al administrador visualizar reportes detallados por producto.</td>
     <td>
       • Se presenta un listado con métricas como total de pedidos, estado del mínimo, etc.<br>
@@ -456,7 +456,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
   </tr>
   <tr>
     <td>21</td>
-    <td>Reportes por empleado para el administrador</td>
+    <td>Mostrar reportes por empleado</td>
     <td>El sistema debe permitir al administrador visualizar reportes detallados por empleado.</td>
     <td>
       • Se muestra el desempeño de cada empleado (ventas, cumplimiento, etc.).<br>
@@ -466,7 +466,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
   </tr>
   <tr>
     <td>22</td>
-    <td>Búsqueda en reportes por el administrador</td>
+    <td>Permitir búsqueda en reportes</td>
     <td>El sistema debe permitir al administrador realizar búsquedas dentro de los reportes.</td>
     <td>
       • Existe un campo de búsqueda en la vista de reportes.<br>
@@ -476,7 +476,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
   </tr>
   <tr>
     <td>23</td>
-    <td>Cálculo de nómina para asegurar salario mínimo</td>
+    <td>Calcular de nómina</td>
     <td>El sistema debe calcular automáticamente la nómina de cada empleado y verificar que se cumpla el salario mínimo legal vigente.</td>
     <td>
       • El cálculo considera ventas u otras métricas establecidas.<br>
@@ -545,7 +545,8 @@ Estas con algunos de los istemas que encontramos con similitud a lo requerido
 # 3. User Story Mapping y Backlog del Producto  
 ### 3.1 Story Mapping 
 
-![User Story Map](https://github.com/user-attachments/assets/be71d412-a03b-4fd4-a168-996a95bf14ed)
+![User Story Map](https://github.com/user-attachments/assets/abf764fb-0cb3-4193-be4f-b2c984dfc614)
+
 
 
 ### 3.2 Backlog
