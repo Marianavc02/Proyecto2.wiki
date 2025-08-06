@@ -669,25 +669,20 @@ A continuación, se describen las principales dimensiones y consideraciones téc
 # 5. Interfaces.
 
 ### 5.1 Prototipo
-<div>
-  <h3>Mockups iniciales de la solución</h3>
-  <p>Se realizaron 2 mockups como parte del diseño inicial de la solución:</p>
+<p>Se realizaron 2 mockups como parte del diseño inicial de la solución:</p>
 
-  <h4>Vista de escritorio</h4>
-  <p>Presenta la experiencia del usuario desde un computador, ideal para uso administrativo y navegación más amplia.</p>
-  <p>
-    Link Figma:<br />
-    <img 
-      src="https://github.com/user-attachments/assets/a8fdb388-2929-49ff-a0e6-1159041addd1" 
-      alt="Mockup de escritorio" 
-      width="952" 
-      height="786" 
-    />
-  </p>
+<p>
+  <strong>Vista de escritorio:</strong> presenta la experiencia del usuario desde un computador, ideal para uso administrativo y navegación más amplia.<br>
+  <img width="952" height="786" alt="image" src="https://github.com/user-attachments/assets/a8fdb388-2929-49ff-a0e6-1159041addd1" /><br>
+  <strong>Link Figma:</strong> 
+  <a href="https://www.figma.com/design/dEMdRUjiGwbP4BbgiObwPx/Stanley-Black---Decker?node-id=0-1&t=ay5xVcAESRtWriVz-1" target="_blank">
+    https://www.figma.com/design/dEMdRUjiGwbP4BbgiObwPx/Stanley-Black---Decker?node-id=0-1&t=ay5xVcAESRtWriVz-1
+  </a>
+</p>
 
-  <h4>Vista móvil</h4>
-  <p>Muestra cómo los empleados podrán acceder y navegar desde su celular de forma cómoda y responsive.</p>
-</div>
+<p>
+  <strong>Vista móvil:</strong> muestra cómo los empleados podrán acceder y navegar desde su celular de forma cómoda y responsive.
+</p>
 
 
 
