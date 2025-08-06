@@ -669,4 +669,13 @@ A continuación, se describen las principales dimensiones y consideraciones téc
 # 5. Interfaces.
 
 ### 5.1 Prototipo
+Se realizaron 2 mockups como parte del diseño inicial de la solución:
+Vista de escritorio: presenta la experiencia del usuario desde un computador, ideal para uso administrativo y navegación más amplia.
+link Figma: <img width="952" height="786" alt="image" src="https://github.com/user-attachments/assets/a8fdb388-2929-49ff-a0e6-1159041addd1" />
+
+Vista móvil: muestra cómo los empleados podrán acceder y navegar desde su celular de forma cómoda y responsive.
+
+
+
+
 ### 5.2 Prueba de prototipo
