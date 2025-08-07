@@ -681,17 +681,25 @@ A continuación, se describen las principales dimensiones y consideraciones téc
 </p>
 
 <p>
-  <strong>Vista móvil:</strong> muestra cómo los empleados podrán acceder y navegar desde su celular de forma cómoda y responsive.
+  <strong>Vista móvil:</strong> muestra cómo los empleados y administradores podrán acceder desde su celular de forma cómoda y responsive.
 </p>
 
-**Vista móvil para empleados:**
-[Vista móvil para Empleados ](https://www.figma.com/proto/dEMdRUjiGwbP4BbgiObwPx/Stanley-Black---Decker?page-id=76%3A3&node-id=76-5&viewport=159%2C117%2C0.29&t=62zwLlSkqYsLZhRq-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=76%3A5)
-<img width="237" height="306" alt="VistamovilEmpleado" src="https://github.com/user-attachments/assets/6bfbd0a7-a1fe-4f5a-b158-03fe37dfadb0" />
+<p>
+  <strong>Vista móvil para empleados:</strong><br>
+  <img width="237" height="306" alt="VistamovilEmpleado" src="https://github.com/user-attachments/assets/6bfbd0a7-a1fe-4f5a-b158-03fe37dfadb0" /><br>
+  <strong>Link Figma:</strong>
+  <a href="https://www.figma.com/proto/dEMdRUjiGwbP4BbgiObwPx/Stanley-Black---Decker?page-id=76%3A3&node-id=76-5&viewport=159%2C117%2C0.29&t=62zwLlSkqYsLZhRq-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=76%3A5" target="_blank">
+    Vista móvil para empleados
+  </a>
+</p>
 
-
-**Vista móvil para Admin:**
-[Vista móvil para Admin](https://www.figma.com/proto/dEMdRUjiGwbP4BbgiObwPx/Stanley-Black---Decker?page-id=205%3A4&node-id=205-721&viewport=289%2C95%2C0.16&t=xlNpWjQnjML4Kno7-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=205%3A721)
-<img width="448" height="366" alt="VistamovilAdmin" src="https://github.com/user-attachments/assets/34006290-361a-4abd-938c-c94824bf2e7e" />
-
+<p>
+  <strong>Vista móvil para administrador:</strong><br>
+  <img width="448" height="366" alt="VistamovilAdmin" src="https://github.com/user-attachments/assets/34006290-361a-4abd-938c-c94824bf2e7e" /><br>
+  <strong>Link Figma:</strong>
+  <a href="https://www.figma.com/proto/dEMdRUjiGwbP4BbgiObwPx/Stanley-Black---Decker?page-id=205%3A4&node-id=205-721&viewport=289%2C95%2C0.16&t=xlNpWjQnjML4Kno7-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=205%3A721" target="_blank">
+    Vista móvil para administrador
+  </a>
+</p>
 
 ### 5.2 Prueba de prototipo
