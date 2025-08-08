@@ -669,37 +669,51 @@ A continuación, se describen las principales dimensiones y consideraciones téc
 # 5. Interfaces.
 
 ### 5.1 Prototipo
-<p>Se realizaron 2 mockups como parte del diseño inicial de la solución:</p>
+<!-- Contenedor general -->
+<div style="display: flex; flex-wrap: wrap; gap: 20px;">
 
-<p>
-  <strong>Vista de escritorio:</strong> presenta la experiencia del usuario desde un computador, ideal para uso administrativo y navegación más amplia.<br>
-  <img width="952" height="786" alt="image" src="https://github.com/user-attachments/assets/a8fdb388-2929-49ff-a0e6-1159041addd1" /><br>
-  <strong>Link Figma:</strong> 
-  <a href="https://www.figma.com/design/dEMdRUjiGwbP4BbgiObwPx/Stanley-Black---Decker?node-id=0-1&t=ay5xVcAESRtWriVz-1" target="_blank">
-    https://www.figma.com/design/dEMdRUjiGwbP4BbgiObwPx/Stanley-Black---Decker?node-id=0-1&t=ay5xVcAESRtWriVz-1
-  </a>
-</p>
+  <!-- Bloque vistas de escritorio -->
+  <div style="flex: 1; min-width: 300px;">
+    <p>
+      <strong>Vista de escritorio:</strong> presenta la experiencia del usuario desde un computador, ideal para uso administrativo y navegación más amplia.
+    </p>
+    <img width="952" height="786" alt="Vista de escritorio general" src="https://github.com/user-attachments/assets/a8fdb388-2929-49ff-a0e6-1159041addd1" /><br>
+    <ul>
+      <li>
+        <a href="https://www.figma.com/proto/dEMdRUjiGwbP4BbgiObwPx/Stanley-Black---Decker?page-id=0%3A1&node-id=144-5&p=f&viewport=144%2C246%2C0.1&t=hDhIzjxibaJYbDI5-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=144%3A5&show-proto-sidebar=1" target="_blank">
+          Ver prototipo PC empleados
+        </a>
+      </li>
+      <li>
+        <a href="https://www.figma.com/proto/dEMdRUjiGwbP4BbgiObwPx/Stanley-Black---Decker?page-id=216%3A5&node-id=216-6&viewport=259%2C31%2C0.18&t=INlC6fX6ddYtvWqC-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=216%3A6" target="_blank">
+          Ver prototipo PC administrador
+        </a>
+      </li>
+    </ul>
+  </div>
 
-<p>
-  <strong>Vista móvil:</strong> muestra cómo los empleados y administradores podrán acceder desde su celular de forma cómoda y responsive.
-</p>
+  <!-- Bloque vistas móviles -->
+  <div style="flex: 1; min-width: 300px;">
+    <p>
+      <strong>Vista móvil:</strong> muestra cómo los empleados y administradores podrán acceder desde su celular de forma cómoda y responsive.
+    </p>
+    <ul>
+      <li>
+        <img width="237" height="306" alt="Vista móvil empleados" src="https://github.com/user-attachments/assets/6bfbd0a7-a1fe-4f5a-b158-03fe37dfadb0" /><br>
+        <a href="https://www.figma.com/proto/dEMdRUjiGwbP4BbgiObwPx/Stanley-Black---Decker?page-id=76%3A3&node-id=76-5&viewport=159%2C117%2C0.29&t=62zwLlSkqYsLZhRq-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=76%3A5" target="_blank">
+          Ver prototipo móvil empleados
+        </a>
+      </li>
+      <li>
+        <img width="448" height="366" alt="Vista móvil administrador" src="https://github.com/user-attachments/assets/34006290-361a-4abd-938c-c94824bf2e7e" /><br>
+        <a href="https://www.figma.com/proto/dEMdRUjiGwbP4BbgiObwPx/Stanley-Black---Decker?page-id=205%3A4&node-id=205-721&viewport=289%2C95%2C0.16&t=xlNpWjQnjML4Kno7-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=205%3A721" target="_blank">
+          Ver prototipo móvil administrador
+        </a>
+      </li>
+    </ul>
+  </div>
 
-<p>
-  <strong>Vista móvil para empleados:</strong><br>
-  <img width="237" height="306" alt="VistamovilEmpleado" src="https://github.com/user-attachments/assets/6bfbd0a7-a1fe-4f5a-b158-03fe37dfadb0" /><br>
-  <strong>Link Figma:</strong>
-  <a href="https://www.figma.com/proto/dEMdRUjiGwbP4BbgiObwPx/Stanley-Black---Decker?page-id=76%3A3&node-id=76-5&viewport=159%2C117%2C0.29&t=62zwLlSkqYsLZhRq-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=76%3A5" target="_blank">
-    Vista móvil para empleados
-  </a>
-</p>
+</div>
 
-<p>
-  <strong>Vista móvil para administrador:</strong><br>
-  <img width="448" height="366" alt="VistamovilAdmin" src="https://github.com/user-attachments/assets/34006290-361a-4abd-938c-c94824bf2e7e" /><br>
-  <strong>Link Figma:</strong>
-  <a href="https://www.figma.com/proto/dEMdRUjiGwbP4BbgiObwPx/Stanley-Black---Decker?page-id=205%3A4&node-id=205-721&viewport=289%2C95%2C0.16&t=xlNpWjQnjML4Kno7-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=205%3A721" target="_blank">
-    Vista móvil para administrador
-  </a>
-</p>
 
 ### 5.2 Prueba de prototipo
