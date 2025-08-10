@@ -556,6 +556,11 @@ El backlog propuesto para el proyecto puede ser encontrado en el enlace a contin
 [Backlog](https://github.com/users/Marianavc02/projects/6)
 ### 3.3 Sprint 1 Planning
 
+Los requisitos Definidos para realizarse durante el sprint 1 pueden visualizarse en el backlog del proyecto, allí estan definidas con su respectivo responsable y sus criterios de aceptación.
+Pueden ser identificados con la etiqueta Sprint 1 (Azul)
+
+[Backlog](https://github.com/users/Marianavc02/projects/6/views/1)
+
 # 4. Diseño de la arquitectura.
 ### 4.1 Alcance
 
