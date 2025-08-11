@@ -722,3 +722,5 @@ A continuación, se describen las principales dimensiones y consideraciones téc
 
 
 ### 5.2 Prueba de prototipo
+
+En la entrega realizada al cliente se realizaron algunas pruebas del mockup con su flujo básico y este fue aprobado por Luisa Vallejo quien es la encragada del proyecto, sin emabrgo, como grupo estamos a la espera de recibir la retroalimentación realizada por sus superiores. Esta retroalimentación la tendremos en una reunión que se llevará a cabo el día Martes 12 de Agosto a las 10:30 Am.
