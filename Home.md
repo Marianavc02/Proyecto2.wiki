@@ -24,10 +24,15 @@ Empleados de la compañía Stanley Black&Decker Regional Medellín.
 
 ## ¿Qué vas a encontrar en esta wiki?
 ### Nuestras entregas 
+
 [Sprint 0](https://github.com/Marianavc02/Proyecto2/wiki/Sprint-0)
+
 [Sprint 1](https://github.com/Marianavc02/Proyecto2/wiki/Sprint-1)
+
 [Sprint 2](https://github.com/Marianavc02/Proyecto2/wiki/Sprint-2)
+
 [Sprint 3](https://github.com/Marianavc02/Proyecto2/wiki/Sprint-3)
+
 
 ### Nuestros reportes Weekly
 [Weekly Reports](https://github.com/Marianavc02/Proyecto2/wiki/Weekly)
