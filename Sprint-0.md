@@ -556,8 +556,10 @@ El backlog propuesto para el proyecto puede ser encontrado en el enlace a contin
 [Backlog](https://github.com/users/Marianavc02/projects/6)
 ### 3.3 Sprint 1 Planning
 
-Los requisitos Definidos para realizarse durante el sprint 1 pueden visualizarse en el backlog del proyecto, allí estan definidas con su respectivo responsable y sus criterios de aceptación.
-Pueden ser identificados con la etiqueta Sprint 1 (Azul)
+Los requisitos Definidos para realizarse durante el sprint 1 pueden visualizarse en el backlog del proyecto, allí estan definidas con su respectivo responsable, criterios de aceptación, además de su prioridad y estimación (Días).
+ 
+Pueden ser identificados con la etiqueta Sprint 1 de color azul. 
+La primera reunión para dar incio al trabajo para este sprint esta programada con el equipo de trabajo y el cliente el día 12 de Agosto a las 10:30 am. 
 
 [Backlog](https://github.com/users/Marianavc02/projects/6/views/1)
 
