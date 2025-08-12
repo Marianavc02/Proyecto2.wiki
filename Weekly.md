@@ -28,3 +28,4 @@ En este encuentro estuvimos en reunión con nuestro cliente.
 En el primer momento tuvimos algunas retroalimentaciones por parte de Luisa, en el cual nos habló sobre la priorización de algunos requisitos, algunas funcionalidades adicionales a tener en cuenta y también aclaramos algunos detalles o dudas que teníamos como grupo para iniciar con el desarrollo del sprint # 1, dudas relacionadas con tema de Mockup, requisitos, clasificación de algunas necesidades y el requisito se IA que se mencionó durante la presentación del Sprintn 0.
 En el transcurso de esta reunión también se solicitaron a Luisa alguno recursos que requerimos para iniciar el desarrollo de las primeras funcionalidades. 
 
+**Evidencia**
