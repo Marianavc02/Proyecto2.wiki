@@ -1,7 +1,7 @@
 # Bienvenido a la Wiki de Nuestro proyecto **SBD ToolBox** 🧰
-## Descripción del proyecto💻
-### Nombre
-SDB ToolBox
+## Descripción del proyecto
+### Nombre ✒️
+SDB ToolBox 
 
 ### Objetivo general 🔍
 Desarrollar una página web que permita a los empleados acceder y gestionar su beneficio de compra de herramientas, con el fin de optimizar el proceso, mejorar la experiencia de usuario y garantizar un acceso seguro a la información.
