@@ -17,6 +17,13 @@ Asignamos responsabilidades específicas a cada integrante, establecimos una fec
 
 Durante esta semana llevamos a cabo una segunda reunión grupal en la cual logramos avances importantes para el proyecto. Trabajamos en la definición de los requsiitos funcionales, elaboramos el user story mapping y establecimos las bases principales para el desarrollo. Además, comenzamos a diseñar los primeros mockups, guiándonos por la infromación recopilada en la reunión previa con el cliente. También compartimos los avances individuales realizados hasta el momento realizando ajustes y mejoras a estos avances.
 
-**Evidencias:**
+**Evidencias:** 
 
 <img width="677" height="437" alt="image" src="https://github.com/user-attachments/assets/e61b4b72-ce39-4d74-bd70-5a591f84d922" />
+
+
+#Weekly 3 - Semana 5
+En este encuentro estuvimos en reunión con nuestro cliente.
+En el primer momento tuvimos algunas retroalimentaciones por parte de Luisa, en el cual nos habló sobre la priorización de algunos requisitos, algunas funcionalidades adicionales a tener en cuenta y también aclaramos algunos detalles o dudas que teníamos como grupo para iniciar con el desarrollo del sprint # 1, dudas relacionadas con tema de Mockup, requisitos, clasificación de algunas necesidades y el requisito se IA que se mencionó durante la presentación del Sprintn 0.
+En el transcurso de esta reunión también se solicitaron a Luisa alguno recursos que requerimos para iniciar el desarrollo de las primeras funcionalidades. 
+
