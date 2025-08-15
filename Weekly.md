@@ -31,3 +31,11 @@ En el transcurso de esta reunión también se solicitaron a Luisa alguno recurso
 **Evidencia**
 
 <img width="940" height="414" alt="Captura de pantalla 2025-08-12 110633" src="https://github.com/user-attachments/assets/1dc4d9cf-ef48-4ed1-9266-33ca3e215d01" />
+
+# Weelky 4 - Semana 5
+
+Durante esta reunión como grupo revisamos el documento maestro que tenemos para el sprint 1, allí revisamos las cosas a hacer, dudas y necesidades para iniciar con su cumplimiento. Además finiquitamos detalles sobre las responsabilidades de cada integrante y tareas a realizar para el inicio del desarrollo del MVP.
+Establecimos algunas fechas como para la creación del proyecto y algunas tareas, como se va a manejar el repositorio de git hub(Buenas practicas) y la proxima reunión que vamos a tener como grupo. 
+ 
+**Evidencia**
+<img width="679" height="447" alt="image" src="https://github.com/user-attachments/assets/6bca5ba4-fb03-44c6-9221-94f0142b9e16" />
