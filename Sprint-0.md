@@ -613,11 +613,7 @@ A continuación, se describen las principales dimensiones y consideraciones téc
 | 4  | Tiempo de carga de productos                   | La lista de productos debe cargarse completamente en menos de 2 segundos bajo condiciones normales de red. |
 | 5  | Autenticación segura                           | El sistema debe usar Microsoft Authenticator y cuentas de Outlook para verificar la identidad de los usuarios. No se permite el registro libre. |
 | 6 | Protección de datos                            | Toda la información debe ser cifrada en tránsito (HTTPS) y en reposo. |
-| 7 | Accesibilidad básica                           | El sistema debe cumplir con WCAG 2.1 nivel AA para accesibilidad mínima. |
-| 8 | Usabilidad en campañas                         | Los mensajes deben ser claros cuando no se cumple el pedido mínimo o el salario mínimo. |
-| 9 | Disponibilidad durante campañas                | El sistema debe garantizar una disponibilidad del 99.9% durante las campañas activas. |
-| 10 | Rendimiento bajo carga                         | El sistema debe mantener un tiempo de respuesta inferior a 2 segundos con hasta 100 usuarios concurrentes. |
-
+| 7 | Disponibilidad durante campañas                | El sistema debe garantizar una disponibilidad del 99.9% durante las campañas activas. |
 ---
 
 
