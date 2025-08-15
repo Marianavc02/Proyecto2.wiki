@@ -29,3 +29,5 @@ En el primer momento tuvimos algunas retroalimentaciones por parte de Luisa, en 
 En el transcurso de esta reunión también se solicitaron a Luisa alguno recursos que requerimos para iniciar el desarrollo de las primeras funcionalidades. 
 
 **Evidencia**
+
+<img width="940" height="414" alt="Captura de pantalla 2025-08-12 110633" src="https://github.com/user-attachments/assets/1dc4d9cf-ef48-4ed1-9266-33ca3e215d01" />
