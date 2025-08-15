@@ -610,19 +610,13 @@ A continuación, se describen las principales dimensiones y consideraciones téc
 | 1  | Soporte para múltiples usuarios simultáneos    | El sistema debe soportar al menos 400 usuarios conectados simultáneamente sin afectar el rendimiento. |
 | 2  | Interfaz comprensible                          | La interfaz debe ser fácil de entender para usuarios sin experiencia técnica, con iconos claros y textos explicativos. |
 | 3  | Compatibilidad con dispositivos                | La aplicación debe ser completamente funcional tanto en dispositivos móviles (celulares y tabletas) como en computadores de escritorio. |
-| 4  | Sección de ayuda                               | Debe existir una sección de ayuda dentro del sistema que permita resolver dudas frecuentes y brindar soporte básico. |
-| 5  | Tiempo de carga de productos                   | La lista de productos debe cargarse completamente en menos de 2 segundos bajo condiciones normales de red. |
-| 6  | Autenticación segura                           | El sistema debe usar Microsoft Authenticator y cuentas de Outlook para verificar la identidad de los usuarios. No se permite el registro libre. |
-| 7  | Control de acceso por roles                    | El sistema debe restringir funcionalidades según el rol del usuario (administrador o empleado). |
-| 8 | Protección de datos                            | Toda la información debe ser cifrada en tránsito (HTTPS) y en reposo. |
-| 9 | Validación de condiciones de negocio           | El sistema debe evitar que un usuario agregue productos si con ello su salario baja del mínimo legal vigente. |
-| 10 | Accesibilidad básica                           | El sistema debe cumplir con WCAG 2.1 nivel AA para accesibilidad mínima. |
-| 11 | Usabilidad en campañas                         | Los mensajes deben ser claros cuando no se cumple el pedido mínimo o el salario mínimo. |
-| 12 | Automatización de campañas                     | El sistema debe activar y desactivar automáticamente las campañas según las fechas configuradas por el administrador. |
-| 13 | Exportación de reportes                        | El sistema debe permitir exportar reportes de empleados y productos en formato Excel. |
-| 14 | Disponibilidad durante campañas                | El sistema debe garantizar una disponibilidad del 99.9% durante las campañas activas. |
-| 15 | Rendimiento bajo carga                         | El sistema debe mantener un tiempo de respuesta inferior a 2 segundos con hasta 100 usuarios concurrentes. |
-| 16 | Escalabilidad mínima                           | La arquitectura debe permitir escalar vertical u horizontalmente en caso de que se extienda el uso. |
+| 4  | Tiempo de carga de productos                   | La lista de productos debe cargarse completamente en menos de 2 segundos bajo condiciones normales de red. |
+| 5  | Autenticación segura                           | El sistema debe usar Microsoft Authenticator y cuentas de Outlook para verificar la identidad de los usuarios. No se permite el registro libre. |
+| 6 | Protección de datos                            | Toda la información debe ser cifrada en tránsito (HTTPS) y en reposo. |
+| 7 | Accesibilidad básica                           | El sistema debe cumplir con WCAG 2.1 nivel AA para accesibilidad mínima. |
+| 8 | Usabilidad en campañas                         | Los mensajes deben ser claros cuando no se cumple el pedido mínimo o el salario mínimo. |
+| 9 | Disponibilidad durante campañas                | El sistema debe garantizar una disponibilidad del 99.9% durante las campañas activas. |
+| 10 | Rendimiento bajo carga                         | El sistema debe mantener un tiempo de respuesta inferior a 2 segundos con hasta 100 usuarios concurrentes. |
 
 ---
 
