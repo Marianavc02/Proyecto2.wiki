@@ -40,9 +40,7 @@
 | Desarrollo Sprint1           |                                                                                                                                         |
 |-------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
 | **Cumplimiento funcional**    | - Las **historias de usuario** planificadas para el Sprint 1 fueron implementadas correctamente en el **MVP1**.<br>- Funcionalidades logradas:<br>  • Visualizar detalles de producto.<br>  • Agregar y eliminar productos del carrito.<br>  • Acceder y gestionar el carrito.<br>  • Cargar y visualizar productos.<br>  • Cargar lista de empleados.<br>  • Permitir una búsqueda general.<br>  • Filtrar productos por marca.<br>  • Visualizar mensaje de pedido mínimo.<br>  • Mostrar el estado mínimo de pedido.<br><br>[Repositorio en GitHub](https://github.com/Marianavc02/Proyecto2.git) |
-| **Gestión técnica del desarrollo** | Al inicio se creó un repositorio en GitHub, el cual permitió organizar el proyecto de manera colaborativa.
-
-Una de las primeras tareas realizadas fue la creación del proyecto y la carga de la base de datos, que sirvió como base para que los demás integrantes pudieran continuar con el desarrollo de las funcionalidades planificadas.
+| **Gestión técnica del desarrollo** | Al inicio se creó un repositorio en GitHub, el cual permitió organizar el proyecto de manera colaborativa.Una de las primeras tareas realizadas fue la creación del proyecto y la carga de la base de datos, que sirvió como base para que los demás integrantes pudieran continuar con el desarrollo de las funcionalidades planificadas.
 
 Además de los requisitos funcionales, se implementaron requisitos no funcionales como el diseño del Home y la barra de navegación (navbar), que no estaban contemplados inicialmente como historias de usuario, pero resultaron necesarios para mejorar la estética y usabilidad de la aplicación.
 
