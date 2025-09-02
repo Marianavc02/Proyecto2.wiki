@@ -40,7 +40,17 @@
 | Desarrollo Sprint1           |                                                                                                                                         |
 |-------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
 | **Cumplimiento funcional**    | - Las **historias de usuario** planificadas para el Sprint 1 fueron implementadas correctamente en el **MVP1**.<br>- Funcionalidades logradas:<br>  • Visualizar detalles de producto.<br>  • Agregar y eliminar productos del carrito.<br>  • Acceder y gestionar el carrito.<br>  • Cargar y visualizar productos.<br>  • Cargar lista de empleados.<br>  • Permitir una búsqueda general.<br>  • Filtrar productos por marca.<br>  • Visualizar mensaje de pedido mínimo.<br>  • Mostrar el estado mínimo de pedido.<br><br>[Repositorio en GitHub](https://github.com/Marianavc02/Proyecto2.git) |
-| **Gestión técnica del desarrollo** | - Se usaron de manera adecuada las **herramientas de control de versiones Git y GitHub**.<br>- El repositorio fue creado por **Mariana y Alexandra**, quienes desarrollaron la primera parte (Home y carga de la base de datos).<br>- Cada integrante trabajó en su **propia rama**, documentando y comentando el código antes de hacer *merge*.<br>- Posteriormente, Camilo, Ángel y los demás miembros fueron sumando funcionalidades.<br>- **Mariana y Ángel trabajaron en simultáneo**, coordinando tareas sin conflictos en el repositorio.<br>- El repositorio contiene **todo el código correspondiente al MVP1**, organizado y versionado correctamente. |
+| **Gestión técnica del desarrollo** | Al inicio se creó un repositorio en GitHub, el cual permitió organizar el proyecto de manera colaborativa.
+
+Una de las primeras tareas realizadas fue la creación del proyecto y la carga de la base de datos, que sirvió como base para que los demás integrantes pudieran continuar con el desarrollo de las funcionalidades planificadas.
+
+Además de los requisitos funcionales, se implementaron requisitos no funcionales como el diseño del Home y la barra de navegación (navbar), que no estaban contemplados inicialmente como historias de usuario, pero resultaron necesarios para mejorar la estética y usabilidad de la aplicación.
+
+La gestión del código se realizó utilizando Git, donde cada integrante trabajó en su propia rama para desarrollar su parte del proyecto.
+
+Antes de hacer merge a la rama principal, el código era revisado y validado por el Scrum Master, lo que aseguraba calidad y coherencia en las entregas.
+
+Este flujo de trabajo permitió que el repositorio se mantuviera organizado, versionado y con todas las funcionalidades correspondientes al MVP1, garantizando un desarrollo ordenado y colaborativo.|
 
 
 # Sección 7. Casos de pruebas (CP)
