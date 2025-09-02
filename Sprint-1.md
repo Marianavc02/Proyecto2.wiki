@@ -25,19 +25,23 @@
 
 # Sección 3. Análisis del Mercado
 
-
+| **Subsección** | **Contenido** |
 |----------------|---------------|
 | **Investigación de mercado** | Actualmente, Stanley Black & Decker ofrece a sus empleados en diferentes sedes beneficios de compra de productos a precio de fábrica, sin embargo, en la sede Medellín este beneficio no contaba con una solución tecnológica adecuada. El piloto con Excel y Forms evidenció la necesidad de un sistema centralizado.<br><br>Se identificó que existen prácticas similares en otras empresas del sector industrial y de manufactura, donde los beneficios a empleados se gestionan mediante plataformas internas, lo que confirma la viabilidad y pertinencia de esta propuesta. |
 | **Segmentación del mercado** | **Usuarios principales:** empleados de la sede Medellín (aprox. 400 personas) que pueden acceder al beneficio.<br><br>**Usuarios administrativos:** 1 a 3 personas encargadas de gestionar, validar y controlar las solicitudes.<br><br>**Segmentos clave:**<br>- Colaboradores jóvenes y técnicos, que esperan plataformas rápidas, usables en dispositivos móviles.<br>- Administradores, que requieren reportes claros y procesos automatizados para reducir carga laboral. |
 | **Clientes objetivo** | - **Empleado (colaborador):** busca una experiencia sencilla, intuitiva y confiable para adquirir herramientas a precio de fábrica.<br>- **Administrador (ej. Luisa):** necesita optimizar la gestión de pedidos, reducir errores y contar con informes automatizados. |
 | **Análisis de competencia** | - **Alternativa actual:** uso de Excel + Microsoft Forms.<br>  - Ventaja → bajo costo y fácil de implementar.<br>  - Desventaja → poco escalable, propenso a errores y mala experiencia de usuario.<br><br>- **Competencia externa (otras plataformas de beneficios laborales):** ofrecen soluciones avanzadas, pero suelen ser costosas y no se ajustan a las reglas de negocio específicas de Stanley Black & Decker.<br><br>**Oportunidad:** construir una plataforma propia y adaptada a las necesidades internas, que combine la facilidad de uso para el colaborador con la eficiencia administrativa. |
 
+---
 
 # Sección 4. Producto o servicio
+
+| **Subsección** | **Contenido** |
 |----------------|---------------|
 | **Descripción del producto / servicio** | Se propone el desarrollo de una plataforma web centralizada para la gestión de pedidos de herramientas a precio de fábrica.<br><br>**Características principales:**<br>- Catálogo interactivo con filtros (marca, tipo de herramienta, nombre).<br>- Carrito de compras con validación automática de reglas de negocio.<br>- Autenticación con correo y contraseña.<br>- Panel administrativo para gestionar pedidos y generar reportes.<br>- Configuración de fechas de apertura y cierre de campañas. |
 | **Propuesta de valor** | - **Para empleados:** una experiencia intuitiva y rápida, que les permite realizar pedidos sin errores ni procesos engorrosos.<br>- **Para administradores:** reducción del trabajo manual, consolidación automática de pedidos y facilidad en la toma de decisiones gracias a reportes claros.<br>- **Para la empresa:** escalabilidad del beneficio a otras sedes y optimización de recursos administrativos. |
 | **Ciclo de vida del producto / servicio** | - **Introducción:** Implementación piloto en la sede Medellín con aprox. 400 empleados.<br>- **Crecimiento:** Extensión a otras sedes de Colombia, mejorando funcionalidades con base en retroalimentación.<br>- **Madurez:** Plataforma consolidada como el canal oficial de beneficios de compra para empleados, con integración a sistemas internos (ej. nómina, inventario).<br>- **Mantenimiento y mejora:** Actualización de reglas de negocio, incorporación de nuevas categorías de productos y mejoras de seguridad/usabilidad. |
+
 
 # Sección 5. Implementación
 | Implementación      |                                                                                                                                                                                                                                                   |
