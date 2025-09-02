@@ -28,8 +28,20 @@
 # Sección 4. Producto o servicio
 
 # Sección 5. Implementación
+| Implementación |                                                                                                                                            |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| **Cronograma**             | - El proyecto se organizó en **3 sprints**, con reuniones cada **8 días** (4 reuniones principales: 3 con Luisa y 1 interna).<br>- También se realizaron reuniones extraordinarias a última hora para resolver dificultades puntuales.<br>- Al inicio hubo problemas con la **base de datos**, principalmente en la carga y estructura de la información, lo que retrasó el cronograma.<br>- Con apoyo de Luisa se obtuvo una nueva base de datos, y a partir de ese momento, en **2 semanas** se logró avanzar rápidamente en el código.<br>- Aunque el cronograma no se cumplió al pie de la letra debido a estas dificultades, se alcanzaron los objetivos planeados de manera satisfactoria. |
+| **Hitos Clave**            | - **Entrega y corrección de la base de datos** con Luisa.<br>- **Adaptación del código** al nuevo esquema de datos.<br>- **Finalización de las funcionalidades del Sprint 1** en un MVP funcional.<br>- Los hitos fueron importantes, coherentes con la meta del proyecto, y además **medibles y alcanzables**. |
+| **Recursos Necesarios**    | - Se trabajó con **PostgreSQL** como base de datos principal, la cual fue migrada a la nube mediante **Supabase**.<br>- La justificación de este recurso es que la aplicación dependía totalmente de la base de datos, y la migración a Supabase permitió un trabajo colaborativo y acceso remoto seguro.<br>- La principal dificultad fue que la base de datos estaba **incompleta en el apartado de imágenes**, lo que generó retrasos en algunos procesos.<br>- Aun así, el recurso fue fundamental para el desarrollo del proyecto. |
+
 
 # Sección 6. Desarrollo Sprint 1
+
+| Desarrollo Sprint1           |                                                                                                                                         |
+|-------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+| **Cumplimiento funcional**    | - Las **historias de usuario** planificadas para el Sprint 1 fueron implementadas correctamente en el **MVP1**.<br>- Funcionalidades logradas:<br>  • Visualizar detalles de producto.<br>  • Agregar y eliminar productos del carrito.<br>  • Acceder y gestionar el carrito.<br>  • Cargar y visualizar productos.<br>  • Cargar lista de empleados.<br>  • Permitir una búsqueda general.<br>  • Filtrar productos por marca.<br>  • Visualizar mensaje de pedido mínimo.<br>  • Mostrar el estado mínimo de pedido.<br><br>👉 [Repositorio en GitHub](https://github.com/TU_REPOSITORIO_AQUI) |
+| **Gestión técnica del desarrollo** | - Se usaron de manera adecuada las **herramientas de control de versiones Git y GitHub**.<br>- El repositorio fue creado por **Mariana y Alexandra**, quienes desarrollaron la primera parte (Home y carga de la base de datos).<br>- Cada integrante trabajó en su **propia rama**, documentando y comentando el código antes de hacer *merge*.<br>- Posteriormente, Camilo, Ángel y los demás miembros fueron sumando funcionalidades.<br>- **Mariana y Ángel trabajaron en simultáneo**, coordinando tareas sin conflictos en el repositorio.<br>- El repositorio contiene **todo el código correspondiente al MVP1**, organizado y versionado correctamente. |
+
 
 # Sección 7. Casos de pruebas (CP)
 
