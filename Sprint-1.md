@@ -59,7 +59,8 @@
 # Sección 10. Anexos
 
 ## Evidencias de Reunión
-
+[Weekly](https://github.com/Marianavc02/Proyecto2/wiki/Weekly)
 ## Link del backlog
-
+[Backlog](https://github.com/users/Marianavc02/projects/6)
 ## Link del Código
+[Código](https://github.com/Marianavc02/Proyecto2.git)
