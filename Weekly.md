@@ -32,10 +32,39 @@ En el transcurso de esta reunión también se solicitaron a Luisa alguno recurso
 
 <img width="940" height="414" alt="Captura de pantalla 2025-08-12 110633" src="https://github.com/user-attachments/assets/1dc4d9cf-ef48-4ed1-9266-33ca3e215d01" />
 
-# Weelky 4 - Semana 5
+# Weelky 4 - Semana 6
 
 Durante esta reunión como grupo revisamos el documento maestro que tenemos para el sprint 1, allí revisamos las cosas a hacer, dudas y necesidades para iniciar con su cumplimiento. Además finiquitamos detalles sobre las responsabilidades de cada integrante y tareas a realizar para el inicio del desarrollo del MVP.
 Establecimos algunas fechas como para la creación del proyecto y algunas tareas, como se va a manejar el repositorio de git hub(Buenas practicas) y la proxima reunión que vamos a tener como grupo. 
  
 **Evidencia**
 <img width="679" height="447" alt="image" src="https://github.com/user-attachments/assets/6bca5ba4-fb03-44c6-9221-94f0142b9e16" />
+
+# Weekly 5 - Semana 7
+En esta weekly se socializaron los avances relacionados con la **carga de la base de datos**.  
+Se demostró cómo se realizaba la carga de los productos y se evidenció que el equipo continúa siguiendo el cronograma establecido.  
+
+Como dificultad principal, se presentaron complicaciones con el formato de la base de datos, lo cual generó retrasos iniciales. Sin embargo, este inconveniente fue solucionado tras conversar con Luisa y definir un formato más adecuado y aceptable para la carga de datos.  
+
+Adicionalmente, se discutió la importancia de **migrar la base de datos a Supabase**, con el fin de facilitar el acceso a todos los integrantes del equipo y permitir un trabajo más colaborativo y eficiente.  
+
+Evidencia:
+
+
+# Weekly 6 - Semana 8
+Durante esta reunión se presentaron mayores avances en las funcionalidades del sistema, destacando que ya se encuentran listas:  
+- La **carga de archivos**.  
+- La **visualización de productos**.  
+- La **clasificación de productos por marca** en base a su ID.  
+- Las funciones de **agregar, visualizar y eliminar productos del carrito**.  
+
+Aún quedaron pendientes las últimas funcionalidades, especialmente relacionadas con la gestión del stock. Se acordó que será necesario discutir con Luisa la mejor manera de implementar esta parte, para asegurar un correcto manejo del inventario y un adecuado filtrado de los productos.  
+
+Además, se realizó la distribución de tareas para la entrega del documento maestro. Paralelamente, el equipo comenzó la preparación del **pitch para la presentación**, afinando detalles y realizando ajustes con el objetivo de entregar un **Sprint 1 sólido y completo**.  
+
+Evidencia:
+
+
+# Weelky 7 - Semana 8
+
+
