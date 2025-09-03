@@ -49,6 +49,7 @@ Como dificultad principal, se presentaron complicaciones con el formato de la ba
 Adicionalmente, se discutió la importancia de **migrar la base de datos a Supabase**, con el fin de facilitar el acceso a todos los integrantes del equipo y permitir un trabajo más colaborativo y eficiente.  
 
 Evidencia:
+![WhatsApp Image 2025-08-29 at 11 01 06 AM](https://github.com/user-attachments/assets/5690d571-6ee8-4f02-bd70-49f3ea68deb0)
 
 
 # Weekly 6 - Semana 8
