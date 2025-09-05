@@ -92,7 +92,8 @@ Para mantener consistencia en el código, seguiremos el estándar oficial PEP8 d
 ### Estrategia de Branching: 
 **En este proyecto hemos decidido usar una estrategia de ramas personales.**
 
-* Cada integrante tiene su propia rama permanente, con nombre identificador.
+* Cada integrante tiene su propia rama permanente, con nombre identificador 
+(alexa, maria, mari, cami, luis, **main**(Principal))
 
 * Cada integrante realiza sus cambios y commits en su rama personal.
 
