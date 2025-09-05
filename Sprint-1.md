@@ -65,10 +65,53 @@
 # Sección 8. Checklist Calidad del Software
 
 ## Estándares de nombramiento
+Para mantener consistencia en el código, seguiremos el estándar oficial PEP8 de Python junto con las guías de estilo de Django, el cual tiene como reglas principales:
+
+* Variables y funciones → snake_case
+
+* Clases y modelos → PascalCase
+
+* Constantes → MAYÚSCULAS_CON_GUIONES
+
+* Archivos y carpetas → nombres en minúsculas, con guiones bajos si es necesario
+
+* Plantillas (templates) → minúsculas con guiones bajos
+
+* Migraciones → Django ya las nombra automáticamente, se respetarán los nombres generados.
+
+
+**Referencias: **
+
+[PEP8 for Python](https://peps.python.org/pep-0008/)
+
+[Djando Coding Style](https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/coding-style/)
 
 ## Análisis estático de código
 
 ## Extras
+### Estrategia de Branching: 
+**En este proyecto hemos decidido usar una estrategia de ramas personales.**
+
+* Cada integrante tiene su propia rama permanente, con nombre identificador.
+
+* Cada integrante realiza sus cambios y commits en su rama personal.
+
+* Antes de trabajar, cada integrante debe asegurarse de que su rama está actualizada con los últimos cambios de main.
+Esto se hace sincronizando su rama personal con main.
+
+**Cuando los cambios en la rama personal están listos y probados localmente:**
+* El integrante hace merge de su rama personal con main.
+
+* Luego hace push directo al main.
+
+* No se requiere revisión por pares ni pull requests; cada integrante es responsable de que su código no rompa el funcionamiento del proyecto.
+
+**Justificación:**
+* Es un modelo conocido y anteriormente usado por el equipo de trabajo.
+* Cada integrante trabaja en su propia rama sin preocuparse por crear ramas nuevas para cada funcionalidad lo que evita confusiones en el manejo de múltiples ramas.
+* Cada miembro tiene control total sobre su rama, lo que facilita trabajar en paralelo sin bloquear a otros.
+
+Estamos evaluando la posibilidad de migrar hacia un modelo como GitHub Flow, que incluye pull requests y revisiones por pares, para mejorar la calidad y seguridad en la integración.
 
 # Sección 9. Calidad del software
 
