@@ -113,6 +113,8 @@ Esto se hace sincronizando su rama personal con main.
 
 Estamos evaluando la posibilidad de migrar hacia un modelo como GitHub Flow, que incluye pull requests y revisiones por pares, para mejorar la calidad y seguridad en la integración.
 
+### Pipeline
+### Herramientas de analisis de seguridad
 # Sección 9. Calidad del software
 
 # Sección 10. Anexos
