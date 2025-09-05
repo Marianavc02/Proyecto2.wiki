@@ -80,7 +80,7 @@ Para mantener consistencia en el código, seguiremos el estándar oficial PEP8 d
 * Migraciones → Django ya las nombra automáticamente, se respetarán los nombres generados.
 
 
-**Referencias: **
+**Referencias:**
 
 [PEP8 for Python](https://peps.python.org/pep-0008/)
 
