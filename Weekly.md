@@ -67,12 +67,6 @@ Evidencia:
 
 
 # Weelky 7 - Semana 8
-Aquí va una versión clara y presentable del weekly:
-
----
-
-# Weekly – Resumen de avances
-
 Nos reunimos con **Luisa** para mostrar los avances del desarrollo. En general, le gustó mucho el estado del proyecto y validamos algunas inquietudes:
 
 ## Inquietudes y propuestas
