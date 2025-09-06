@@ -90,6 +90,6 @@ Nos reunimos con **Luisa** para mostrar los avances del desarrollo. En general, 
 1. Esperar la confirmación de TI para la reunión de despliegue e infraestructura.
 2. Definir el formato final del **Excel de carga masiva** (incluyendo nuevos campos).
 3. Evaluar la **migración de base de datos a AWS** y su impacto en tiempos/costos.
+<img width="1600" height="841" alt="image" src="https://github.com/user-attachments/assets/37fbfefe-a93b-4db4-b453-821e1f7fb4fa" />
 
-<img width="1280" height="719" alt="image" src="https://github.com/user-attachments/assets/dadcfdb8-912a-41e3-88c3-8a4f881a2d38" />
 
