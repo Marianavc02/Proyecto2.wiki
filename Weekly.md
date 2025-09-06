@@ -67,5 +67,29 @@ Evidencia:
 
 
 # Weelky 7 - Semana 8
+Aquí va una versión clara y presentable del weekly:
 
+---
+
+# Weekly – Resumen de avances
+
+Nos reunimos con **Luisa** para mostrar los avances del desarrollo. En general, le gustó mucho el estado del proyecto y validamos algunas inquietudes:
+
+## Inquietudes y propuestas
+
+* **Agregar nuevos campos al Excel que se carga:** propusimos agregar campos como **cantidad mínima por pedido** y **foto del producto** para evitar la carga uno a uno (como está ahora). Luisa comentó que le gusta la idea y la revisará con su equipo.
+* **Despliegue e infraestructura:** Luisa gestionará una reunión con el **equipo de TI** para tratar temas de **despliegue** y **base de datos en la nube**.
+* **Base de datos:** preguntamos si es posible migrar a **AWS** para mejorar el rendimiento, ya que **Supabase** se ha sentido lento.
+
+## Feedback
+
+* **Diseño/estética:** le pareció **agradable** y considera que **vamos bien** con los avances.
+
+## Próximos pasos
+
+1. Esperar la confirmación de TI para la reunión de despliegue e infraestructura.
+2. Definir el formato final del **Excel de carga masiva** (incluyendo nuevos campos).
+3. Evaluar la **migración de base de datos a AWS** y su impacto en tiempos/costos.
+
+<img width="1280" height="719" alt="image" src="https://github.com/user-attachments/assets/dadcfdb8-912a-41e3-88c3-8a4f881a2d38" />
 
