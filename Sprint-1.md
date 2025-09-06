@@ -87,6 +87,14 @@ Para mantener consistencia en el código, seguiremos el estándar oficial PEP8 d
 [Djando Coding Style](https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/coding-style/)
 
 ## Análisis estático de código
+En este proyecto se integraron herramientas de análisis y formateo de código para asegurar que el desarrollo sea consistente, limpio y mantenible.
+Para ello usamos las siguientes herramientas:
+* **Flake8:** Usado para nalizar el código en busca de errores de sintaxis, malas prácticas y estilos que no cumplen con PEP8, detectando problemas como importaciones o variables no usadas.
+* **Black:** Este es un formateador automatico de código, elimina discusiones sobre estilo de código en el equipo, ya que el formato se aplica de manera uniforme y automática.
+* **isort:** Se encarga de ordenar los import de cada archivo, mantiene los imports ordenados y evita duplicados, lo que mejora la claridad y la consistencia del código.
+
+Estas herramientas son recomendadas por la comunidad de Python y ampliamente utilizadas en proyectos Django y otros frameworks. Adoptarlas en nuestro proyecto garantiza que seguimos buenas prácticas reconocidas internacionalmente, facilitando la colaboración y el mantenimiento futuro.
+
 
 ## Extras
 ### Estrategia de Branching: 
@@ -116,9 +124,9 @@ Estamos evaluando la posibilidad de migrar hacia un modelo como GitHub Flow, que
 
 ### Pipeline
 ### Herramientas de analisis de seguridad
-# Sección 9. Calidad del software
 
-# Sección 10. Anexos
+
+# Sección 9. Anexos
 
 ## Evidencias de Reunión
 [Weekly](https://github.com/Marianavc02/Proyecto2/wiki/Weekly)
