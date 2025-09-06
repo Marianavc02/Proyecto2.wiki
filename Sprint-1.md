@@ -122,9 +122,38 @@ Esto se hace sincronizando su rama personal con main.
 
 Estamos evaluando la posibilidad de migrar hacia un modelo como GitHub Flow, que incluye pull requests y revisiones por pares, para mejorar la calidad y seguridad en la integración.
 
-### Pipeline
-### Herramientas de analisis de seguridad
+### Pipeline y Herramientas de analisis de seguridad
 
+Se configuró un pipeline de integración continua (CI) que puede visualizarse en el archivo .github/workflows/ci.yml dentro del repositorio.
+
+Al realizar un pull request hacia la rama main, el pipeline ejecuta automáticamente los jobs definidos, que incluyen:
+
+**1. Job lint-and-format (Formateo y estilo de código)**
+
+Se encarga del análisis estático del código, asegurando que se cumplan los estándares de estilo y formateo antes de que los cambios se fusionen en main.
+
+**Herramientas utilizadas:**
+
+* black: formatea el código automáticamente.
+
+* isort: organiza las importaciones de manera ordenada.
+
+* flake8: realiza revisión de estilo y detección de errores comunes.
+
+**2. Job security (Seguridad de código y dependencias)**
+
+Se encarga de asegurar la seguridad del código y sus dependencias, identificando posibles vulnerabilidades.
+
+**Herramientas utilizadas:**
+
+* bandit: analiza el código fuente en busca de posibles problemas de seguridad (por ejemplo, contraseñas en texto plano o fuera de .env).
+
+* safety: verifica las dependencias listadas en requirements.txt para detectar vulnerabilidades conocidas.
+
+
+Además de esto el pull request debe ser revisado por al menos 1 de los integrantes del equipo antes de ser aprovado para ir al main. 
+
+Las herramientas seleccionadas para este pipeline fueron elegidas porque son altamente recomendadas por la comunidad de Python y Django, ampliamente utilizadas en proyectos profesionales para asegurar la calidad, consistencia y seguridad del código.
 
 # Sección 9. Anexos
 
