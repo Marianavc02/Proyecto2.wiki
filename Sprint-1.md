@@ -20,6 +20,15 @@
 ---
 
 # Sección 1. Resumen ejecutivo
+| Elemento | Contenido |
+|----------|-----------|
+| **Descripción del Negocio** | Stanley Black & Decker es una multinacional con más de 175 años de experiencia en la fabricación de herramientas manuales, eléctricas e industriales. Su propuesta de valor se centra en ofrecer soluciones confiables, innovadoras y sostenibles para profesionales y hogares en todo el mundo. En Medellín, el proyecto responde a la necesidad de los empleados de acceder a productos a precio de fábrica de forma digital y eficiente, mediante una plataforma centralizada que mejora la experiencia del usuario y optimiza los procesos administrativos. |
+| **Fundadores / Equipo de Gestión** | Fundada por **Frederick T. Stanley (1843)** y **S. Duncan Black & Alonzo Decker (1910)**; la fusión en 2010 dio origen a Stanley Black & Decker. A nivel local, el equipo del proyecto está conformado por desarrolladores, testers y diseñadores bajo un modelo Scrum, con roles definidos (Scrum Master, UX, Arquitectura, Programación, Testing) y acompañamiento de la administradora Luisa (cliente). |
+| **Productos / Servicios** | **Global:** Herramientas eléctricas y manuales (DEWALT, Stanley, Black+Decker), soluciones industriales (Irwin), almacenamiento y equipos para exteriores. <br> **Local (Medellín):** Plataforma web interna que ofrece catálogo digital, carrito de compras, autenticación segura, validación de reglas de negocio, panel administrativo y reportes automáticos. |
+| **Mercado Objetivo** | **Global:** Profesionales de la construcción, manufactura, bricolaje y sectores industriales a nivel mundial. <br> **Local:** Aprox. 400 empleados de la sede Medellín que acceden a beneficios corporativos. Segmentos clave: jóvenes técnicos (que priorizan usabilidad móvil) y administradores (que requieren reportes automatizados y reducción de carga operativa). |
+| **Competencia** | **Actual:** Procesos con Excel + Microsoft Forms (ventaja: bajo costo; desventaja: poco escalable y propenso a errores). <br> **Externa:** Plataformas de beneficios laborales más completas, pero costosas y menos adaptadas a las reglas de negocio de Stanley. <br> **Ventaja competitiva:** Respaldo global de la marca, diferenciación por innovación, confiabilidad y adaptación a necesidades locales. |
+| **Objetivos a Corto y Largo Plazo** | **Corto Plazo:** Implementar y consolidar el piloto de la plataforma en Medellín, optimizar pedidos, reducir errores y mejorar experiencia de usuario.|
+
 
 # Sección 2. Descripción del Negocio
 
