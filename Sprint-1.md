@@ -31,6 +31,12 @@
 
 
 # Sección 2. Descripción del Negocio
+| Elemento | Contenido |
+|----------|-----------|
+| **Historia y Antecedentes** | Stanley Black & Decker nace de la fusión de Stanley Works (1843) y Black & Decker (1910), consolidada en 2010. La empresa ha crecido a través de innovación constante y adquisiciones de marcas icónicas (DeWalt, Craftsman, Irwin, Proto, Lenox). En Medellín, se detectó que el beneficio de compra de herramientas a empleados se gestionaba manualmente, lo que motivó el desarrollo de un sistema digital centralizado. |
+| **Misión y Visión** | **Misión global:** “For Those Who Make The World” — herramientas y soluciones para quienes construyen, reparan y protegen lo que más valoramos. <br> **Visión global:** Ser líder mundial en soluciones innovadoras y sostenibles, reconocida entre las empresas más responsables y sostenibles. <br> **Mega local (Colombia Services):** Mejorar la experiencia de empleados y administradores en el acceso a beneficios corporativos mediante una plataforma digital intuitiva y eficiente. |
+| **Valores** | **Globales:** Innovación, integridad, excelencia, sostenibilidad y responsabilidad social. Se materializan en compromisos como neutralidad de carbono al 2030, impulso a la formación técnica (“Grow the Trades”) y mejora continua de procesos. <br> **Locales:** Coherencia con los valores globales, aplicados en el proyecto mediante confiabilidad, transparencia, simplicidad de uso y eficiencia administrativa. |
+
 
 # Sección 3. Análisis del Mercado
 
