@@ -235,16 +235,243 @@ El objetivo es posicionar la aplicación como una herramienta confiable, moderna
 
 ---
 
-#  Sección 2. Protocolo de Pruebas de Usabilidad
+# Sección 2. Protocolo de Pruebas de Usabilidad
 
 Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el sistema, usando como referencia el **“Protocolo de Pruebas de Usabilidad”**.  
- *Solo se deben planear las pruebas; la ejecución se realizará durante el Sprint 3.*
+*Solo se deben planear las pruebas; la ejecución se realizará durante el Sprint 3.*
+
+---
+
+## Tareas
 
 | **Aspecto** | **Criterios de evaluación** |
 |--------------|-----------------------------|
 | **Tareas** | • Las tareas están redactadas de forma comprensible.<br>• Las tareas representan objetivos reales del usuario. |
+
+### **Tareas propuestas**
+1. Iniciar sesión en el sistema y acceder al catálogo de productos.  
+2. Buscar un producto específico usando la barra de búsqueda.
+3. Buscar productos usando los filtros.
+4. Agregar hasta 5 productos distintos al carrito (sin repetir referencias). 
+5. Intentar agregar un sexto producto y observar la respuesta del sistema.  
+6. Seleccionar un producto con pedido mínimo y verificar la respuesta del sistema.  
+7. Revisar y confirmar el pedido final.  
+8. Intentar acceder al sistema fuera de temporada y verificar el mensaje mostrado.  
+9. **(Administrador)** Consultar reportes de pedidos por empleado o producto.  
+10. **(Administrador)** Aplicar filtros de búsqueda en los reportes.  
+11. **(Administrador)** Descargar un informe filtrado.  
+12. **(Administrador)** Modificar un pedido de un empleado y guardar los cambios.  
+13. Observar y evaluar la claridad de los mensajes, alertas y navegación general del sistema.
+14. **(Administrador)** Carga un archivo Excel con la información de nuevos empleados en el panel de administración y verifica que los datos se reflejen correctamente en el sistema.
+15. **(Administrador)** Carga un archivo Excel con la información de productos en el panel de administración y verifica que los datos se reflejen correctamente en el sistema.
+16. **(Administrador)** Generar el acta de constancia de entrega de herramientas para un empleado que realizó un pedido, verificando que los campos básicos se autocompleten y que el documento se pueda descargar correctamente.
+17. Visualizar la ventana emergente sobre la política de compra de herramientas al iniciar sesión, revisar el enlace al documento oficial y cerrarla para continuar
+18. **(Administrador)** Buscar un empleado en los reportes, usar la opción “Imprimir resumen de pedido” y generar el documento con los campos requeridos en formato imagen o PDF.
+---
+
+##  Hipótesis y Preguntas
+
+| **Aspecto** | **Criterios de evaluación** |
+|--------------|-----------------------------|
 | **Hipótesis y preguntas** | • Las hipótesis están formuladas con base en el diseño o supuestos previos.<br>• Las preguntas de investigación están alineadas con las tareas.<br>• Los criterios de evaluación son medibles (tiempo, tasa de éxito, errores, satisfacción). |
 
+### **Hipótesis**
+
+1. Los empleados podrán completar las tareas básicas (inicio de sesión, búsqueda, compra y validación de reglas) sin requerir asistencia.
+2. Los mensajes emergentes, alertas y notificaciones serán comprensibles y guiarán correctamente al usuario.
+3. Los usuarios entenderán las restricciones de cantidad, pedido mínimo y disponibilidad estacional sin instrucciones adicionales.
+4. El flujo de compra será intuitivo y podrá completarse en menos de 5 minutos.
+5. Los administradores podrán gestionar reportes, cargar archivos y generar documentos (actas, resúmenes, etc.) sin dificultad.
+6. El sistema autocompletará correctamente los datos en los documentos generados, reduciendo errores manuales.
+7. Las opciones para descargar o imprimir archivos serán fáciles de localizar y usar.
+8. La ventana emergente de política de compra será visible, comprensible y no interrumpirá de forma molesta la navegación.
+
+---
+
+##  Preguntas de investigación
+
+- ¿Los empleados comprenden las restricciones del sistema (máximo de productos, pedido mínimo, disponibilidad por temporada)?  
+- ¿Pueden localizar productos fácilmente usando la búsqueda y los filtros?  
+- ¿Qué tan claro y útil es el mensaje emergente de política de compra al iniciar sesión?  
+- ¿Los usuarios entienden los mensajes de error o advertencia cuando exceden límites o incumplen reglas?  
+- ¿El proceso de compra resulta fluido y sin confusión?  
+- ¿El panel administrativo es fácil de usar para consultar reportes, aplicar filtros y descargar informes?  
+- ¿Los administradores logran cargar correctamente archivos Excel (empleados o productos) sin errores ni dudas?  
+- ¿El sistema genera correctamente el acta de entrega y el resumen de pedido con los datos autocompletados?  
+- ¿Los documentos descargados (PDF o imagen) son claros, completos y con formato correcto?  
+- ¿Los usuarios están satisfechos con la facilidad general del sistema y su interfaz?
+  
+---
+## Preguntas al usuario (Por tarea)
+
+### 1. Iniciar sesión en el sistema y acceder al catálogo de productos
+**Preguntas:**
+- ¿Tuviste alguna dificultad para iniciar sesión?  
+- ¿El sistema te indicó claramente que habías ingresado correctamente?  
+- ¿El acceso al catálogo fue intuitivo?
+
+---
+
+### 2. Buscar un producto específico usando la barra de búsqueda
+**Preguntas:**
+- ¿Encontraste fácilmente la barra de búsqueda?  
+- ¿El resultado coincidió con lo que esperabas?  
+- ¿Qué tan rápido respondió el sistema?
+
+---
+
+### 3. Buscar productos usando los filtros
+**Preguntas:**
+- ¿Los filtros fueron fáciles de entender y usar?  
+- ¿Los resultados cambiaron como esperabas al aplicar un filtro?  
+- ¿Hubo algún filtro que no comprendiste?
+
+---
+
+### 4. Agregar hasta 5 productos distintos al carrito (sin repetir referencias)
+**Preguntas:**
+- ¿El proceso de agregar productos fue claro?  
+- ¿El sistema confirmó la acción de agregar un producto?  
+- ¿Te resultó sencillo identificar productos distintos?
+
+---
+
+### 5. Intentar agregar un sexto producto y observar la respuesta del sistema
+**Preguntas:**
+- ¿El sistema explicó claramente por qué no podías agregar más productos?  
+- ¿El mensaje fue claro y útil?  
+- ¿Qué harías si quisieras modificar tu selección?
+
+---
+
+### 6. Seleccionar un producto con pedido mínimo y verificar la respuesta del sistema
+**Preguntas:**
+- ¿Notaste fácilmente que el producto tenía un pedido mínimo?  
+- ¿El mensaje o validación fue clara?  
+- ¿El sistema te ayudó a corregir la cantidad?
+
+---
+
+### 7. Revisar y confirmar el pedido final
+**Preguntas:**
+- ¿La información del pedido era fácil de revisar?  
+- ¿Encontraste fácilmente la opción de confirmar?  
+- ¿Qué tan confiado te sentiste al finalizar la compra?
+
+---
+
+### 8. Intentar acceder al sistema fuera de temporada
+**Preguntas:**
+- ¿El mensaje sobre la disponibilidad fue claro?  
+- ¿Entendiste por qué no podías acceder?  
+- ¿Te pareció informativo o restrictivo?
+
+---
+
+### 9. (Administrador) Consultar reportes de pedidos por empleado o producto
+**Preguntas:**
+- ¿Encontraste fácilmente la sección de reportes?  
+- ¿La información se mostró de forma clara?  
+- ¿El flujo fue intuitivo?
+
+---
+
+### 10. (Administrador) Aplicar filtros de búsqueda en los reportes
+**Preguntas:**
+- ¿Los filtros fueron fáciles de identificar?  
+- ¿Los resultados cambiaron como esperabas?  
+- ¿El sistema respondió rápidamente?
+
+---
+
+### 11. (Administrador) Descargar un informe filtrado
+**Preguntas:**
+- ¿La opción de descarga era visible?  
+- ¿Entendiste el formato del archivo?  
+- ¿El informe descargado fue útil o legible?
+
+---
+
+### 12. (Administrador) Modificar un pedido de un empleado y guardar los cambios
+**Preguntas:**
+- ¿Fue sencillo encontrar la opción para editar?  
+- ¿El sistema confirmó que los cambios se guardaron?  
+- ¿Tuviste alguna duda sobre lo que podías modificar?
+
+---
+
+### 13. Observar la claridad de mensajes y navegación general
+**Preguntas:**
+- ¿Los mensajes te parecieron claros y útiles?  
+- ¿En algún momento no entendiste qué hacía el sistema?  
+- ¿Qué parte te pareció más fácil o confusa?
+
+---
+
+### 14. (Administrador) Cargar un archivo Excel con nuevos empleados
+**Preguntas:**
+- ¿Encontraste fácilmente la opción de carga?  
+- ¿El sistema indicó el formato correcto del archivo?  
+- ¿Los nuevos empleados aparecieron correctamente?
+
+---
+
+### 15. (Administrador) Cargar un archivo Excel con productos
+**Preguntas:**
+- ¿El proceso fue similar al de carga de empleados?  
+- ¿El sistema mostró algún mensaje de éxito o error?  
+- ¿Los productos se reflejaron correctamente?
+
+---
+
+### 16. (Administrador) Generar el acta de constancia de entrega de herramientas
+**Preguntas:**
+- ¿Fue claro el flujo para generar el acta?  
+- ¿Los datos autocompletados eran correctos?  
+- ¿Pudiste descargar el documento sin problemas?
+
+---
+
+### 17. Visualizar la ventana emergente sobre la política de compra
+**Preguntas:**
+- ¿Viste la ventana emergente al iniciar sesión?  
+- ¿El mensaje fue claro y comprensible?  
+- ¿Te resultó fácil cerrarla y continuar?
+
+---
+
+### 18. (Administrador) Buscar un empleado y generar el resumen del pedido
+**Preguntas:**
+- ¿La opción “Imprimir resumen de pedido” fue fácil de encontrar?  
+- ¿El documento mostró toda la información esperada?  
+- ¿Qué formato preferirías (imagen o PDF) y por qué?
+
+---
+
+##  Preguntas de investigación
+
+- ¿Los empleados comprenden las restricciones del sistema (máximo de productos, pedido mínimo, disponibilidad por temporada)?  
+- ¿Pueden localizar productos fácilmente usando la búsqueda y los filtros?  
+- ¿Qué tan claro y útil es el mensaje emergente de política de compra al iniciar sesión?  
+- ¿Los usuarios entienden los mensajes de error o advertencia cuando exceden límites o incumplen reglas?  
+- ¿El proceso de compra resulta fluido y sin confusión?  
+- ¿El panel administrativo es fácil de usar para consultar reportes, aplicar filtros y descargar informes?  
+- ¿Los administradores logran cargar correctamente archivos Excel (empleados o productos) sin errores ni dudas?  
+- ¿El sistema genera correctamente el acta de entrega y el resumen de pedido con los datos autocompletados?  
+- ¿Los documentos descargados (PDF o imagen) son claros, completos y con formato correcto?  
+- ¿Los usuarios están satisfechos con la facilidad general del sistema y su interfaz?  
+---
+
+## Criterios de Evaluación
+
+| **Criterio** | **Descripción** | **Métrica** |
+|---------------|----------------|--------------|
+| **Tasa de éxito** | Porcentaje de tareas completadas sin ayuda. | % de tareas exitosas |
+| **Tiempo promedio por tarea** | Tiempo que tarda cada participante en completar una tarea. | Segundos / minutos |
+| **Errores** | Número de intentos fallidos o acciones incorrectas. | Conteo por tarea |
+| **Clicks innecesarios** | Pasos o interacciones adicionales fuera del flujo esperado. | Número de clicks extra |
+| **Satisfacción del usuario** | Grado de satisfacción general con la experiencia. | Escala Likert 1–5 |
+| **Claridad de mensajes** | Nivel de comprensión de alertas y validaciones del sistema. | % de usuarios que los interpretan correctamente |
 
 ---
 
