@@ -10,9 +10,11 @@
 - [Sección 2. Protocolo de Pruebas de Usabilidad](#sección-2-protocolo-de-pruebas-de-usabilidad)
 - [Sección 3. Pruebas Automáticas de Software](#sección-3-pruebas-automáticas-de-software)
 - [Sección 4. Desarrollo de Código (MVP2)](#sección-4-desarrollo-de-código-mvp2)
-- [Sección 5. Sustentación](#sección-5-sustentación)
-  - [5.1 Para el Cliente](#51-para-el-cliente)
-  - [5.2 Para el Profesor](#52-para-el-profesor)
+- [Sección 5. Anexos](#sección-5-anexos)
+  - [Evidencias de Reunión](#evidencias-de-reunión)
+  - [Link del backlog](#link-del-backlog)
+  - [Link del Código](#link-del-código)
+
 
 ---
 
@@ -114,25 +116,10 @@
 
 ---
 
-# Sección 5. Sustentación
-
-## 5.1 Para el Cliente
-| Elemento | Contenido |
-|-----------|-----------|
-| **Formato** | Presentación tipo *pitch* (corta y visual). |
-| **Contenido** | Mostrar objetivo del sprint, avances y pendientes. |
-| **Enfoque** | Valor agregado para el cliente, claridad visual. |
-
----
-
-## 5.2 Para el Profesor
-| Área | Descripción |
-|------|--------------|
-| **Desarrollo de código** | Demo de las funcionalidades implementadas. |
-| **Plan de Negocios** | Resumen de la actualización (marketing y finanzas). |
-| **Pruebas de Usabilidad** | Presentación del protocolo planeado. |
-| **Pruebas Automáticas** | Resultados, cobertura y demostración técnica. |
-
----
-
-> 📌 **Recuerda:** todo debe quedar documentado en la herramienta de gestión (wiki o equivalente) y no en archivos separados.
+# Sección 5. Anexos
+## Evidencias de Reunión
+[Weekly](https://github.com/Marianavc02/Proyecto2/wiki/Weekly)
+## Link del backlog
+[Backlog](https://github.com/users/Marianavc02/projects/6)
+## Link del Código
+[Código](https://github.com/Marianavc02/Proyecto2.git)
