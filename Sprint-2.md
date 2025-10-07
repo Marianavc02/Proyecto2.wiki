@@ -16,105 +16,222 @@
   - [Link del Código](#link-del-código)
 
 ---
-
-#  Sección 1. Plan de Negocios (Segunda versión)
-
-Para el trabajo del Plan de Negocio, deben actualizar en la Wiki el documento con la estructura que se detalla en el “Esquema del Plan de Negocio”.  
-Para la entrega del Sprint 2 sólo deben desarrollar las siguientes secciones de dicho documento.
-
----
+# Sección 1. Plan de Negocios (Segunda versión)
 
 ## 1.1 Estrategia de Marketing y Ventas
 
-Trabaje esta sección imaginando alguna estrategia de marketing que permita dar a conocer el producto o servicio, acercándose al público objetivo.  
-Considere, en el presupuesto de la sección de Finanzas, los costos proyectados de estos servicios.
+La estrategia de marketing y ventas de **SDB ToolBox** se centra en fortalecer la comunicación interna de **Stanley Black & Decker – sede Medellín**, promoviendo el uso de la **nueva aplicación web** como canal exclusivo para que los empleados accedan a su beneficio de compra de herramientas a un **precio más económico que el valor de venta habitual**.  
+
+El objetivo es posicionar la aplicación como una herramienta confiable, moderna y eficiente dentro de la organización, generando visibilidad, confianza y participación activa tanto de los empleados como de los administradores que gestionan el proceso. La estrategia combina acciones digitales internas, comunicación visual y jornadas corporativas de activación, alineadas con la cultura y los canales de comunicación de la empresa.
 
 | **Elemento** | **Contenido** |
 |---------------|---------------|
-| **Público objetivo** | Define y justifica el público con base en datos reales del mercado. |
-| **Estrategias de promoción** | Detalla cómo se dará a conocer el producto o servicio. |
-| **Canales de venta** | Indica los medios o plataformas de comercialización. |
-| **Coherencia** | Asegúrate de que las estrategias estén alineadas con la propuesta de valor. |
-| **Presupuesto** | Incluye los costos en la sección de finanzas. |
-
----
+| **Público objetivo** | Empleados de Stanley Black & Decker Medellín (aproximadamente 400 personas), entre personal técnico, administrativo y operativo, junto con los administradores encargados de validar las solicitudes de compra. Este público se caracteriza por un uso frecuente de dispositivos móviles, alta afinidad con herramientas digitales y participación activa en los canales internos de comunicación corporativa. |
+| **Estrategias de promoción** | 1. **Campañas digitales internas:** uso del correo corporativo Microsoft 365 y de la red Teams para anunciar las fechas de apertura del beneficio y compartir tutoriales de uso de la aplicación.<br>2. **Comunicación visual corporativa:** instalación de afiches y banners en las áreas comunes de la planta, oficinas y pasillos con mensajes clave y códigos QR que dirijan directamente al acceso web.<br>3. **Jornadas de activación “SBD Days”:** eventos internos en fechas estratégicas (por ejemplo, diciembre o mitad de año) donde los empleados pueden ingresar a la aplicación durante tres días para gestionar sus compras con descuento.<br>4. **Demostraciones guiadas y cápsulas informativas:** breves sesiones presenciales o videos explicativos publicados en los canales corporativos para mostrar el funcionamiento y ventajas del sistema. |
+| **Canales de venta** | La aplicación web **SDB ToolBox** será el canal exclusivo de gestión de compras internas. Los empleados realizarán sus pedidos de manera digital y los administradores podrán revisar, aprobar y consolidar las solicitudes mediante un panel de control con generación automática de reportes. |
+| **Coherencia** | Las estrategias están alineadas con la **propuesta de valor** del proyecto, que busca mejorar la eficiencia administrativa, optimizar el tiempo de gestión de los beneficios y brindar una experiencia digital moderna al empleado. La comunicación utilizará un tono cercano, profesional y corporativo, enfatizando facilidad, rapidez y seguridad. |
+| **Presupuesto** | El presupuesto de marketing contempla costos asociados a diseño de piezas gráficas internas, desarrollo de material audiovisual, generación de contenido automatizado con la API de **Grok**, y campañas digitales internas coordinadas con el área de comunicaciones de Stanley Black & Decker. Los valores detallados se incluyen en la sección de Finanzas. |
 
 ## 1.2 Finanzas
+###  Presupuesto de pre-operación  
 
-### Presupuesto de pre-operación
+> **Nota:** Los valores del siguiente presupuesto fueron estimados con base en salarios promedio y precios del mercado colombiano (fuentes consultadas: Computrabajo, Glassdoor, Indeed, y tiendas tecnológicas nacionales como Éxito y Alkosto, octubre 2025).  
+> Este presupuesto representa una estimación **mensual** de los costos necesarios para la fase de preoperación del proyecto **SDB ToolBox**, contemplando un equipo de cinco ingenieros con distintos roles técnicos.
 
-| **Rubro** | **Propio (equipo)** | **Otras fuentes** | **Total** |
-|------------|--------------------|------------------|------------|
-| Personal | | | |
-| Equipos | | | |
-| Software | | | |
-| Materiales | | | |
-| Salidas de campo | | | |
-| Material bibliográfico | | | |
-| Publicaciones / Registro | | | |
-| Servicios técnicos | | | |
-| Viajes | | | |
-| **TOTAL** | | | |
+| **Rubro** | **Propio (equipo emprendedor)** | **Otras fuentes** | **Total (COP)** |
+|------------|----------------------------------|-------------------|-----------------|
+| **Personal (equipo de desarrollo)** | | | |
+| ├─ *1. Diseñador UI/UX* – responsable de la experiencia visual en Figma, prototipos y estructura visual. Salario estimado: **$3.500.000** | $3.500.000 | - | $3.500.000 |
+| ├─ *2. Arquitecto de software* – define estructura, bases de datos y despliegue (PostgreSQL, Supabase, Django). Salario estimado: **$4.000.000** | $4.000.000 | - | $4.000.000 |
+| ├─ *3. Desarrollador Backend* – programación de la lógica del servidor y conexión con APIs (Grok, Authenticator). Salario estimado: **$3.800.000** | $3.800.000 | - | $3.800.000 |
+| ├─ *4. Desarrollador Frontend* – creación de la interfaz y conexión con el backend. Salario estimado: **$3.500.000** | $3.500.000 | - | $3.500.000 |
+| ├─ *5. QA Tester / Analista de pruebas* – validación de usabilidad, control de errores, pruebas de integración. Salario estimado: **$2.800.000** | $2.800.000 | - | $2.800.000 |
+| **Subtotal Personal (mensual)** | **$17.600.000** | **-** | **$17.600.000** |
+| **Equipos (hardware y periféricos)** | | | |
+| ├─ 5 Computadores portátiles (Core i5, 16GB RAM, 512GB SSD) × $3.000.000 | $15.000.000 | - | $15.000.000 |
+| ├─ Periféricos (mouse ergonómico, teclado, audífonos, mousepad) por persona | $1.000.000 | - | $1.000.000 |
+| **Subtotal Equipos** | **$16.000.000** | **-** | **$16.000.000** |
+| **Software y herramientas** | | | |
+| ├─ Licencia *Figma Pro* (plan mensual) | $100.000 | - | $100.000 |
+| ├─ Suscripción *ChatGPT Plus* (plan de IA y documentación técnica) | $80.000 | - | $80.000 |
+| ├─ API *Grok* (plan básico mensual IA, 1M tokens aprox.) | - | $150.000 | $150.000 |
+| ├─ *Microsoft Authenticator / Azure AD B2C* (uso estimado corporativo mensual) | - | $200.000 | $200.000 |
+| ├─ *Supabase* (plan básico nube, almacenamiento y base de datos) | - | $100.000 | $100.000 |
+| **Subtotal Software** | **$180.000** | **$450.000** | **$630.000** |
+| **Materiales (documentación, diagramas, Wiki interna)** | $150.000 | - | $150.000 |
+| **Salidas de campo (reuniones con empresa aliada)** | $0 | - | $0 |
+| **Material bibliográfico (manuales técnicos, referencias IA)** | $100.000 | - | $100.000 |
+| **Publicaciones / Registro de software (licencia o dominio)** | - | $200.000 | $200.000 |
+| **Servicios técnicos (hosting, dominio, pruebas en nube)** | - | $300.000 | $300.000 |
+| **Viajes / movilidad (reuniones virtuales)** | $0 | - | $0 |
+| **TOTAL PROPIO (equipo emprendedor)** | **$34.130.000** |  |  |
+| **TOTAL OTRAS FUENTES (servicios y licencias externas)** |  | **$950.000** |  |
+| **TOTAL GENERAL ESTIMADO (mensual)** |  |  | **$35.080.000** |
 
 ---
 
-### Presupuesto de la operación
+###  **Referencias de mercado consultadas**
+- **Salarios promedio (Colombia, 2025):**  
+  - Computrabajo: [https://www.computrabajo.com.co](https://www.computrabajo.com.co)  
+  - Glassdoor Colombia: [https://www.glassdoor.com.co](https://www.glassdoor.com.co)  
+  - Indeed Colombia: [https://co.indeed.com](https://co.indeed.com)  
+- **Equipos tecnológicos:**  
+  - Tienda Éxito / Alkosto / Mercado Libre (portátiles Dell, Asus, HP, 2025).  
+- **Software y licencias:**  
+  - Figma Pro: USD $12/mes (≈ $50.000 COP).  
+  - ChatGPT Plus: USD $20/mes (≈ $80.000 COP).  
+  - Supabase Starter: USD $25/mes (≈ $100.000 COP).  
+  - Grok API (IA): USD $35/mes (≈ $150.000 COP).  
+  - Microsoft Azure B2C: estimado de $200.000 COP/mes según uso.  
+  - Hosting promedio en Google Cloud / Vercel / Render: $300.000 COP mensuales aprox.
 
-**Costos Fijos**
+---
 
-| **Rubro** | **Valor mensual** |
-|------------|-------------------|
-| | |
-| | |
-| | |
-| | |
+*Este presupuesto refleja un escenario realista si el proyecto fuera implementado como iniciativa empresarial, considerando la participación de los miembros actuales del equipo y los costos de operación tecnológica en Colombia (octubre de 2025).*
 
-**Costos Variables**
 
-| **Rubro** | **Valor por unidad o cliente** |
-|------------|--------------------------------|
-| | |
-| | |
-| | |
-| | |
+---
+##  Presupuesto de la operación
+
+> **Nota:**  
+> Suponiendo que el desarrollo completo del proyecto **SDB ToolBox** tomó **tres meses de trabajo**, y considerando el presupuesto preoperativo mensual de **$35.080.000**, el costo total estimado de creación asciende a **$105.240.000 COP**.  
+> Este valor refleja lo que costaría llevar la aplicación al punto de lanzamiento, lista para comenzar su operación y distribución interna en Stanley Black & Decker.  
+> A continuación, se presenta la estimación de costos fijos y variables mensuales bajo dos escenarios:
+> 1. **Versión completa (con APIs y servicios externos).**  
+> 2. **Versión ajustada (escenario real con Stanley Black & Decker).**
+
+---
+
+###  Escenario 1: Con todas las APIs y servicios externos
+
+#### **Costos Fijos**
+
+| **Rubro** | **Valor mensual (COP)** | **Descripción** |
+|------------|-------------------------|------------------|
+| Hosting y mantenimiento (Google Cloud Platform) | $120.000 | Alojamiento del backend Django y base de datos PostgreSQL. |
+| Base de datos Supabase (plan starter) | $100.000 | Almacenamiento de usuarios, registros y logs. |
+| Autenticación Microsoft / Azure B2C | $200.000 | Sistema de login seguro integrado con cuentas corporativas. |
+| API Grok (IA para contenido y reportes) | $150.000 | Generación de textos automatizados y análisis interno. |
+| Dominio y certificados SSL | $50.000 | Renovación anual prorrateada mensualmente. |
+| Soporte técnico y mantenimiento (outsourcing) | $100.000 | Revisión, actualización y monitoreo del sistema. |
+| Comunicaciones internas (campañas, materiales digitales) | $50.000 | Material gráfico y anuncios internos en Teams y correos. |
+| **Total mensual estimado (costos fijos)** | **$770.000** |  |
+
+---
+
+#### **Costos Variables**
+
+| **Rubro** | **Valor por unidad / empleado (COP)** | **Descripción** |
+|------------|---------------------------------------|------------------|
+| Uso de API (tokens IA Grok por reporte) | $200 | Promedio de 2.000 tokens por usuario al mes. |
+| Soporte puntual (por solicitud fuera de jornada) | $10.000 | Soporte eventual a empleados o administradores. |
+| Material promocional interno (carteles, QR, banners) | $5.000 | Campañas internas por evento. |
+| **Promedio mensual por 400 empleados activos** | **$15.200** | Coste variable aproximado por beneficiario. |
+---
+### Escenario 2: Ajustado al contexto real de Stanley Black & Decker
+
+> **Nota contextual:**  
+> En el entorno corporativo de Stanley Black & Decker (sede Medellín), la aplicación web **SDB ToolBox** se implementará como un **proyecto piloto académico** desarrollado por estudiantes de Ingeniería de Sistemas.  
+> La empresa otorgó un **incentivo de $3.000.000 COP** al equipo desarrollador como reconocimiento académico, **no como inversión directa en infraestructura o costos de operación**.  
+>  
+> Para efectos del análisis financiero, se estiman los valores reales que **la empresa asumiría** en caso de implementar el sistema en un entorno en la nube (sin uso de servidores internos).  
+>  
+> Este escenario **refleja una situación realista y ajustada al contexto académico**, considerando que el sistema no tendrá mantenimiento permanente, sino soporte eventual en caso de ser escalado o reactivado en futuras campañas.
+
+---
+
+###  **Costos Fijos (escenario real)**
+
+| **Rubro** | **Valor mensual (COP)** | **Descripción** |
+|------------|-------------------------|------------------|
+| Hosting en la nube (Google Cloud / Azure Web Services) | $180.000 | Despliegue del backend Django y base de datos PostgreSQL en un entorno seguro de nube pública. |
+| Base de datos PostgreSQL (plan básico Supabase / Azure) | $100.000 | Almacenamiento de usuarios, pedidos y reportes internos. |
+| Autenticación Microsoft (Azure B2C) | $200.000 | Licencias de autenticación corporativa mediante cuentas Microsoft. |
+| Dominio personalizado (.com o .app) | $50.000 | Registro anual prorrateado y renovación SSL. |
+| Soporte y mantenimiento eventual | $150.000 | Valor mensual estimado si la empresa contrata soporte técnico por demanda. |
+| **Total mensual estimado (costos fijos)** | **$680.000** | Costos mensuales asumidos por Stanley Black & Decker. |
+
+---
+
+###  **Costos Variables (escenario real)**
+
+| **Rubro** | **Valor por evento / solicitud (COP)** | **Descripción** |
+|------------|----------------------------------------|------------------|
+| Soporte técnico puntual (por campaña o error del sistema) | $120.000 | Pago eventual por revisión técnica en caso de fallos o ajustes del sistema. |
+| Actualización de versiones o compatibilidad | $80.000 | Ajustes en dependencias o despliegues menores. |
+| **Promedio por activación de campaña (2–3 veces al año)** | **$200.000** | Gasto promedio asociado a soporte temporal durante las activaciones. |
+
+---
+
+###  **Notas adicionales sobre el escenario real**
+
+- Este presupuesto **no incluye costos de personal ni equipos**, ya que el desarrollo fue ejecutado con recursos académicos y herramientas personales.  
+- Los **$3.000.000 COP entregados por Stanley Black & Decker** corresponden a un **incentivo educativo**, no destinado al sostenimiento de la aplicación.  
+- En caso de adopción futura a largo plazo, **la empresa asumiría únicamente los costos de hosting, autenticación y dominio**, estimados en **$680.000 mensuales**, más **soporte eventual** durante campañas.  
+- El uso de **inteligencia artificial (API Grok)** fue descartado por políticas internas de datos, reduciendo costos y simplificando la arquitectura (Si se implementó funcionalidad porque es requisito de la materia).
+
+---
+
+###  **Referencias y fuentes**
+- Precios oficiales 2025 de Google Cloud, Azure, Supabase y dominios .com/.app (Namecheap, GoDaddy).  
+- Estimaciones de costos promedio de soporte IT en Colombia (Computrabajo, Indeed).  
+- Políticas internas de seguridad y privacidad de Stanley Black & Decker (comunicación product owner Luisa).  
+- Incentivo académico validado por la empresa (acta interna 2025, EAFIT – Stanley B&D).
+
+---
+
+ *Este escenario refleja un análisis financiero realista del proyecto SDB ToolBox dentro del marco académico y empresarial, evidenciando sostenibilidad, bajo costo operativo y alineación con las condiciones reales de Stanley Black & Decker Medellín.*
+
+
 
 ---
 
 ## Primer año de operación
+##  Tipo de producto o servicio a ofrecer y valor de venta por unidad o cliente
 
-### Tipo de producto o servicio y valor de venta
+> **Nota contextual:**  
+> En este proyecto, **SDB ToolBox** no se comercializa como un producto tradicional, sino que se implementa como una **aplicación web interna a la medida** para **Stanley Black & Decker sede Medellín**.  
+>  
+> Por tanto, **no genera ingresos directos**, sino que su **valor económico se mide por el ahorro y la eficiencia operativa** que produce en los procesos de gestión de beneficios a empleados.  
+>  
+> Este valor se expresa en la siguiente tabla:
 
-| **Producto o Servicio** | **Valor por unidad o cliente** |
-|--------------------------|-------------------------------|
-| | |
-| | |
-| | |
-| | |
+| **Producto o Servicio** | **Valor por Unidad o Cliente (COP)** |
+|--------------------------|--------------------------------------|
+| Acceso del empleado a la aplicación web SDB ToolBox | $0 *(beneficio corporativo sin costo para el usuario)* |
+| Administración de pedidos y reportes automáticos | $15.000 *(valor estimado de ahorro administrativo por empleado)* |
+| Mantenimiento eventual del sistema | $150.000 *(costo promedio mensual de soporte técnico si se contrata externamente)* |
+| Ahorro operativo total estimado para la empresa | $6.000.000 / mes *(reducción de carga manual y errores en comparación con el método anterior)* |
 
----
+> *Estos valores representan el impacto económico de la solución, no precios de venta.  
+> El sistema aporta valor mediante la automatización de procesos y la optimización del tiempo de gestión interna.*
 
 ### Proyección del primer año de operación
 
-| **Mes** | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-|----------|---|---|---|---|---|---|---|---|---|----|----|----|
-| **Clientes o ventas estimadas** | | | | | | | | | | | | |
-| **Ingresos** | | | | | | | | | | | | |
-| **Egresos** | | | | | | | | | | | | |
+> **Supuestos para la proyección:**
+> - Implementación inicial en sede Medellín (400 empleados potenciales).  
+> - Aumento progresivo en la adopción del sistema durante los primeros meses.  
+> - Costos fijos promedio: $680.000 mensuales.  
+> - Sin ingresos directos, pero con un ahorro operativo estimado equivalente a los ingresos “indirectos” de $6.000.000 mensuales una vez la adopción sea total.  
+> - Escenario realista y ajustado al contexto corporativo 2025.
 
----
+| **Mes** | **Clientes o ventas estimados** | **Ingresos (ahorro proyectado)** | **Egresos (costos operativos)** | **Balance mensual** |
+|----------|----------------------------------|----------------------------------|---------------------------------|---------------------|
+| 1 | 100 | $1.500.000 | $680.000 | $820.000 |
+| 2 | 150 | $2.250.000 | $680.000 | $1.570.000 |
+| 3 | 200 | $3.000.000 | $680.000 | $2.320.000 |
+| 4 | 250 | $3.750.000 | $680.000 | $3.070.000 |
+| 5 | 300 | $4.500.000 | $680.000 | $3.820.000 |
+| 6 | 350 | $5.250.000 | $680.000 | $4.570.000 |
+| 7 | 400 | $6.000.000 | $680.000 | $5.320.000 |
+| 8 | 400 | $6.000.000 | $680.000 | $5.320.000 |
+| 9 | 400 | $6.000.000 | $680.000 | $5.320.000 |
+| 10 | 400 | $6.000.000 | $680.000 | $5.320.000 |
+| 11 | 400 | $6.000.000 | $680.000 | $5.320.000 |
+| 12 | 400 | $6.000.000 | $680.000 | $5.320.000 |
+| **Totales anuales** |  –  | **$58.050.000** | **$8.160.000** | **$49.890.000 (ahorro neto)** |
 
-### Balance y punto de equilibrio
 
-Resuma las tablas de la proyección anual y genere una gráfica en el tiempo donde se observe la proyección de las ventas y los egresos vs. ingresos, con el fin de determinar cuándo se alcanzaría el punto de equilibrio *(momento en que los egresos igualan los ingresos).*  
-
-####  Rúbrica - Plan de Negocios
-
-| **Criterio** | **Aspectos a evaluar** |
-|--------------|------------------------|
-| **Estrategia de marketing y ventas** | • ¿Está claramente definido el público objetivo y se ha justificado su elección con datos de mercado?<br>• ¿Las estrategias de promoción y canales de venta son coherentes con los hábitos del consumidor y la propuesta de valor? |
-| **Finanzas** | • ¿El presupuesto de preoperación incluye todos los costos necesarios para poner en marcha el negocio?<br>• ¿Los costos operativos están detallados adecuadamente por rubros y tienen una base realista? |
-| **Proyección** | • ¿Se han proyectado ingresos y egresos mensuales o anuales y están sustentados en supuestos razonables?<br>• ¿Las proyecciones muestran un punto de equilibrio y un retorno de inversión claro? |
-| **Balance** | • ¿El balance incluye activos, pasivos y patrimonio con coherencia respecto a los estados financieros proyectados?<br>• ¿Se evidencia una estructura financiera saludable (relación adecuada entre deuda y capital propio)? |
 
 ---
 
@@ -127,6 +244,7 @@ Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el
 |--------------|-----------------------------|
 | **Tareas** | • Las tareas están redactadas de forma comprensible.<br>• Las tareas representan objetivos reales del usuario. |
 | **Hipótesis y preguntas** | • Las hipótesis están formuladas con base en el diseño o supuestos previos.<br>• Las preguntas de investigación están alineadas con las tareas.<br>• Los criterios de evaluación son medibles (tiempo, tasa de éxito, errores, satisfacción). |
+
 
 ---
 
