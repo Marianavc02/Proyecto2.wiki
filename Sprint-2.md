@@ -206,31 +206,62 @@ El objetivo es posicionar la aplicación como una herramienta confiable, moderna
 > *Estos valores representan el impacto económico de la solución, no precios de venta.  
 > El sistema aporta valor mediante la automatización de procesos y la optimización del tiempo de gestión interna.*
 
-### Proyección del primer año de operación
+##  Proyección del primer año de operación
 
-> **Supuestos para la proyección:**
-> - Implementación inicial en sede Medellín (400 empleados potenciales).  
-> - Aumento progresivo en la adopción del sistema durante los primeros meses.  
-> - Costos fijos promedio: $680.000 mensuales.  
-> - Sin ingresos directos, pero con un ahorro operativo estimado equivalente a los ingresos “indirectos” de $6.000.000 mensuales una vez la adopción sea total.  
-> - Escenario realista y ajustado al contexto corporativo 2025.
+**Supuestos para la proyección**
+- Implementación inicial en sede Medellín (400 empleados potenciales).
+- Aumento progresivo en la adopción del sistema durante los primeros meses.
+- Costos fijos promedio: $680.000 mensuales.
+- Sin ingresos directos; se modela **ahorro operativo** (ingresos “indirectos”) hasta **$6.000.000/mes** cuando la adopción es total.
+- Escenario realista ajustado al contexto corporativo 2025.
 
-| **Mes** | **Clientes o ventas estimados** | **Ingresos (ahorro proyectado)** | **Egresos (costos operativos)** | **Balance mensual** |
-|----------|----------------------------------|----------------------------------|---------------------------------|---------------------|
-| 1 | 100 | $1.500.000 | $680.000 | $820.000 |
-| 2 | 150 | $2.250.000 | $680.000 | $1.570.000 |
-| 3 | 200 | $3.000.000 | $680.000 | $2.320.000 |
-| 4 | 250 | $3.750.000 | $680.000 | $3.070.000 |
-| 5 | 300 | $4.500.000 | $680.000 | $3.820.000 |
-| 6 | 350 | $5.250.000 | $680.000 | $4.570.000 |
-| 7 | 400 | $6.000.000 | $680.000 | $5.320.000 |
-| 8 | 400 | $6.000.000 | $680.000 | $5.320.000 |
-| 9 | 400 | $6.000.000 | $680.000 | $5.320.000 |
+| Mes | Clientes o ventas estimados | Ingresos (ahorro proyectado) | Egresos (costos operativos) | Balance mensual |
+|---:|:----------------------------:|------------------------------:|----------------------------:|----------------:|
+| 1  | 100 | $1.500.000 | $680.000 | $820.000 |
+| 2  | 150 | $2.250.000 | $680.000 | $1.570.000 |
+| 3  | 200 | $3.000.000 | $680.000 | $2.320.000 |
+| 4  | 250 | $3.750.000 | $680.000 | $3.070.000 |
+| 5  | 300 | $4.500.000 | $680.000 | $3.820.000 |
+| 6  | 350 | $5.250.000 | $680.000 | $4.570.000 |
+| 7  | 400 | $6.000.000 | $680.000 | $5.320.000 |
+| 8  | 400 | $6.000.000 | $680.000 | $5.320.000 |
+| 9  | 400 | $6.000.000 | $680.000 | $5.320.000 |
 | 10 | 400 | $6.000.000 | $680.000 | $5.320.000 |
 | 11 | 400 | $6.000.000 | $680.000 | $5.320.000 |
 | 12 | 400 | $6.000.000 | $680.000 | $5.320.000 |
-| **Totales anuales** |  –  | **$58.050.000** | **$8.160.000** | **$49.890.000 (ahorro neto)** |
+| **Totales anuales** | – | **$56.250.000** | **$8.160.000** | **$48.090.000** |
 
+---
+
+## Balance y punto de equilibrio
+
+**Resumen del año 1 (Escenario real)**
+
+| Concepto | Valor mensual promedio (COP) | Valor anual (COP) | Notas |
+|---|---:|---:|---|
+| Ingresos (ahorro proyectado) | $6.000.000 | $56.250.000 | Ahorro por automatización (400 empleados) |
+| Egresos (costos operativos) | $680.000 | $8.160.000 | Hosting, dominio, autenticación y soporte eventual |
+| **Balance neto** | **$5.320.000** | **$48.090.000** | Superávit operativo |
+
+**Claves**
+- Operativamente hay **superávit desde el mes 1** (ingresos > egresos).
+- Con **inversión de desarrollo ≈ $105.240.000**, el **punto de equilibrio financiero** (ahorro acumulado = inversión) **no se alcanza en el primer año**; se proyecta hacia **mes 18–20** con uso continuo.
+
+##  Análisis financiero — Gráficas de proyección
+
+| Gráfica | Descripción | Interpretación |
+|:--:|:--|:--|
+| ![Ingresos vs Egresos (Año 1)](https://github.com/user-attachments/assets/2483b23e-dfa8-4c11-b3bd-fe169cdb7c68) | **Ingresos vs Egresos (Año 1)**<br>Esta gráfica muestra la evolución mensual de los ingresos (ahorros operativos) frente a los egresos (costos fijos de operación). | 📈 Durante los tres primeros meses, los ingresos aumentan gradualmente conforme más empleados adoptan la aplicación. A partir del mes 4, los ingresos superan ampliamente los egresos, manteniendo un **superávit mensual constante de $5,32 millones COP**. Esto demuestra una **alta eficiencia y sostenibilidad operativa** del sistema. |
+| ![Ahorro neto acumulado vs Inversión inicial](https://github.com/user-attachments/assets/f6927645-0701-4b2b-9911-e84f53850176) | **Ahorro neto acumulado vs Inversión inicial**<br>Compara la acumulación progresiva del ahorro total generado por la herramienta con respecto a la inversión inicial del desarrollo. |  El ahorro acumulado crece de forma constante, alcanzando cerca de **$48 millones COP al cierre del primer año**. Aunque aún no iguala la inversión inicial ($105,24 millones COP), el **punto de equilibrio** se proyecta entre los **meses 18 y 20**, lo cual valida la **viabilidad económica del proyecto** a mediano plazo. |
+
+---
+
+###  Conclusión general
+
+- **Rentabilidad:** SDB ToolBox presenta un margen operativo positivo desde el mes 1.  
+- **Sostenibilidad:** Los costos mensuales son bajos ($680.000 COP), mientras que el ahorro potencial es alto ($6.000.000 COP).  
+- **Retorno de inversión:** El proyecto recupera aproximadamente el 45 % de su costo en el primer año.  
+- **Proyección:** Con continuidad y expansión a otras sedes, el sistema alcanzaría su punto de equilibrio antes del segundo año, generando ahorro neto sostenido para Stanley Black & Decker.
 
 
 ---
