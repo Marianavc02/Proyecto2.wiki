@@ -507,6 +507,8 @@ Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el
 ---
 
 #  Sección 3. Pruebas Automáticas de Software
+# 🧪 Sección 3. Pruebas Automáticas de Software
+
 **Nota:**  
 Cada integrante del equipo realizó las pruebas automáticas correspondientes a las funcionalidades que desarrolló, garantizando cobertura mínima sobre todos los requisitos entregados.
 
@@ -517,6 +519,7 @@ Cada integrante del equipo realizó las pruebas automáticas correspondientes a 
 | **RF_12 – Agregar producto al carrito** | Unitaria / Integración ligera | Se verifican las reglas de negocio principales: límite de cinco productos, no permitir repetidos y control de existencia. La prueba asegura que el sistema responde correctamente a las acciones del usuario y mantiene la sesión del carrito actualizada. | Todas las pruebas relacionadas pasaron exitosamente (`pytest` → *8 passed, 3 warnings*).<br><br><img width="624" height="69" alt="image" src="https://github.com/user-attachments/assets/d346ed69-4b18-4e76-9ce7-50f3ac773ce1" /> |
 | **RF_13 – Eliminar producto del carrito** | Unitaria / Integración ligera | Se prueba que el sistema elimine correctamente un producto del carrito, actualice la sesión y muestre el mensaje adecuado cuando el carrito queda vacío o cuando se intenta eliminar un producto inexistente. | Ejecución de pruebas completada sin errores (*passed*).<br><br><img width="624" height="69" alt="image" src="https://github.com/user-attachments/assets/5e59a1c1-f6fe-4708-9b59-47647e3c1ce4" /> |
 | **RF_14 – Ver carrito y resumen** | Integración ligera | Se valida que el sistema renderice la vista del carrito mostrando los productos agregados, el subtotal, el total y los avisos de productos que no cumplen el mínimo de pedido. | Pruebas ejecutadas satisfactoriamente (*passed*).<br><br><img width="624" height="69" alt="image" src="https://github.com/user-attachments/assets/879729b6-0ddb-4bee-a088-ec9a0dc32089" /> |
+| **RF_27 – Descripción automática con IA para productos** | Unitaria / Propiedades | Se realizaron pruebas unitarias verificando la generación automática de descripciones con IA cuando un producto no tiene una descripción completa, el manejo de errores ante falta de API key o conexión, y la correcta presentación de la descripción generada en la interfaz. Estas pruebas aseguran que la integración con la API de IA funcione sin afectar la estabilidad del sistema. | Todas las pruebas ejecutadas exitosamente (`pytest` → *4 passed, 1 warning*).<br>El warning proviene del entorno de prueba y no afecta los resultados.<br><br><img width="598" height="378" alt="image" src="https://github.com/user-attachments/assets/274e7b0f-2452-4991-bf65-83557598b6c1" /> |
 
 ---
 
