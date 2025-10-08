@@ -507,14 +507,19 @@ Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el
 ---
 
 #  Sección 3. Pruebas Automáticas de Software
+**Nota:**  
+Cada integrante del equipo realizó las pruebas automáticas correspondientes a las funcionalidades que desarrolló, garantizando cobertura mínima sobre todos los requisitos entregados.
 
-El proyecto debe tener una estrategia de pruebas automáticas que garanticen la calidad y el buen funcionamiento de la aplicación.
+## Pruebas Automáticas – Funcionalidades hasta el momento
 
-| **Funcionalidad** | **Tipo de Prueba** | **Justificación** |
-|--------------------|--------------------|--------------------|
-| Ejemplo: Algoritmo / Historia de Usuario / Flujo completo / Integración entre componentes | Unitarias / Escenarios / Integración / E2E / Performance | Argumentar por qué se escogió este tipo de prueba para la funcionalidad específica. |
+| **Funcionalidad** | **Tipo de Prueba** | **Justificación** | **Evidencia** |
+|-------------------|--------------------|--------------------|----------------|
+| **RF_12 – Agregar producto al carrito** | Unitaria / Integración ligera | Se verifican las reglas de negocio principales: límite de cinco productos, no permitir repetidos y control de existencia. La prueba asegura que el sistema responde correctamente a las acciones del usuario y mantiene la sesión del carrito actualizada. | Todas las pruebas relacionadas pasaron exitosamente (`pytest` → *8 passed, 3 warnings*).<br><br><img width="624" height="69" alt="image" src="https://github.com/user-attachments/assets/d346ed69-4b18-4e76-9ce7-50f3ac773ce1" /> |
+| **RF_13 – Eliminar producto del carrito** | Unitaria / Integración ligera | Se prueba que el sistema elimine correctamente un producto del carrito, actualice la sesión y muestre el mensaje adecuado cuando el carrito queda vacío o cuando se intenta eliminar un producto inexistente. | Ejecución de pruebas completada sin errores (*passed*).<br><br><img width="624" height="69" alt="image" src="https://github.com/user-attachments/assets/5e59a1c1-f6fe-4708-9b59-47647e3c1ce4" /> |
+| **RF_14 – Ver carrito y resumen** | Integración ligera | Se valida que el sistema renderice la vista del carrito mostrando los productos agregados, el subtotal, el total y los avisos de productos que no cumplen el mínimo de pedido. | Pruebas ejecutadas satisfactoriamente (*passed*).<br><br><img width="624" height="69" alt="image" src="https://github.com/user-attachments/assets/879729b6-0ddb-4bee-a088-ec9a0dc32089" /> |
 
-> *Todas las funcionalidades entregadas deben estar cubiertas por al menos una prueba automática.*
+---
+
 
 ---
 
