@@ -507,7 +507,6 @@ Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el
 ---
 
 #  Sección 3. Pruebas Automáticas de Software
-
 **Nota:**  
 Cada integrante del equipo realizó las pruebas automáticas correspondientes a las funcionalidades que desarrolló, garantizando cobertura mínima sobre todos los requisitos entregados.
 
