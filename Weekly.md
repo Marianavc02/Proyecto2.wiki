@@ -89,7 +89,7 @@ Nos reunimos con **Luisa** para mostrar los avances del desarrollo. En general, 
 
 # Weekly 10- Semana 13 
 
-Durante esta semana llevamos a cabo una reunión como equipo para realizar retrospectiva de la entrega del sprint 2, a partir de ello dejamos asignadas algunas tareas de mejora sobre este sprint y también conversamos sobre las tareas pendientes y los requisitos que nos faltan para el sprint 3. 
-Se dejaron asignados los requisitos y sus responsables en el backlog, realizamos una lista con las tareas asignadas y también realizamos una pequeña división de la parte escrita del documento. 
+Durante esta semana llevamos a cabo una reunión como equipo para realizar una retrospectiva de la entrega del sprint 2, a partir de ello dejamos asignadas algunas tareas de mejora sobre este sprint y también conversamos sobre las tareas pendientes y los requisitos que nos faltan para el sprint 3. 
+Se dejaron asignados los requisitos y sus responsables en el backlog, realizamos una lista con las tareas asignadas, también realizamos una pequeña división de la parte escrita del documento y una lista de temas a conversar con Luisa.
 
 <img width="1280" height="722" alt="image" src="https://github.com/user-attachments/assets/050854ac-764d-468b-984b-d7f00088f62f" />
