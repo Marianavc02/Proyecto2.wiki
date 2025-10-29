@@ -1,16 +1,16 @@
 # Sprint 3: Producto Final
 ## Índice 
-- [ 1. Versión Final del Plan de Negocio](#-versión-final-del-plan-de-negocio)  
-- [ 2. Resultados Pruebas de Usabilidad](#-resultados-pruebas-de-usabilidad)  
-- [ 3. Manual de Usuario](#-manual-de-usuario)  
-   - [ Guía para Usuario](#-guía-para-usuario)  
-   - [ Guía para Administrador](#️-guía-para-administrador)  
-- [ 4. Despliegue de la Aplicación](#️-despliegue-de-la-aplicación)  
-- [ 5. Desarrollo de Código](#-desarrollo-de-código)  
-- [ 6. Anexos](#-anexos)  
-   - [ Evidencias de Reunión](#️-evidencias-de-reunión)  
-   - [ Link del Backlog](#-link-del-backlog)  
-   - [ Link del Código](#-link-del-código)
+- [1. Versión Final del Plan de Negocio](#1-versión-final-del-plan-de-negocio)  
+- [2. Resultados Pruebas de Usabilidad](#2-resultados-pruebas-de-usabilidad)  
+- [3. Manual de Usuario](#3-manual-de-usuario)  
+  - [Guía para Usuario](#guía-para-usuario)  
+  - [Guía para Administrador](#guía-para-administrador)  
+- [4. Despliegue de la Aplicación](#4-despliegue-de-la-aplicación)  
+- [5. Desarrollo de Código](#5-desarrollo-de-código)  
+- [6. Anexos](#6-anexos)  
+  - [Evidencias de Reunión](#evidencias-de-reunión)  
+  - [Link del Backlog](#link-del-backlog)  
+  - [Link del Código](#link-del-código)
 ---
 ##  1. Versión Final del Plan de Negocio
 
