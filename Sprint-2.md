@@ -479,19 +479,6 @@ Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el
 
 ---
 
-##  Preguntas de investigación
-
-- ¿Los empleados comprenden las restricciones del sistema (máximo de productos, pedido mínimo, disponibilidad por temporada)?  
-- ¿Pueden localizar productos fácilmente usando la búsqueda y los filtros?  
-- ¿Qué tan claro y útil es el mensaje emergente de política de compra al iniciar sesión?  
-- ¿Los usuarios entienden los mensajes de error o advertencia cuando exceden límites o incumplen reglas?  
-- ¿El proceso de compra resulta fluido y sin confusión?  
-- ¿El panel administrativo es fácil de usar para consultar reportes, aplicar filtros y descargar informes?  
-- ¿Los administradores logran cargar correctamente archivos Excel (empleados o productos) sin errores ni dudas?  
-- ¿El sistema genera correctamente el acta de entrega y el resumen de pedido con los datos autocompletados?  
-- ¿Los documentos descargados (PDF o imagen) son claros, completos y con formato correcto?  
-- ¿Los usuarios están satisfechos con la facilidad general del sistema y su interfaz?  
----
 
 ## Criterios de Evaluación
 
