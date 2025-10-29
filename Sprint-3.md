@@ -13,35 +13,34 @@
   - [Link del Código](#link-del-código)
 ---
 ##  1. Versión Final del Plan de Negocio
+## 1. Versión Final del Plan de Negocio
 
-<p>El plan de negocio del proyecto <strong>SDB ToolBox</strong> busca demostrar que la solución es <strong>viable, útil y sostenible</strong> dentro del contexto de <strong>Stanley Black &amp; Decker – Medellín</strong>.<br>
-Este documento analiza tanto los posibles <strong>riesgos y contingencias</strong> que podrían afectar la implementación del sistema, como su <strong>viabilidad técnica, económica y operativa</strong>, mostrando cómo el proyecto puede mantenerse en el tiempo y generar beneficios reales para la empresa.</p>
-<p>El propósito final del plan es asegurar que la aplicación pueda <strong>mejorar los procesos internos</strong>, <strong>ahorrar tiempo administrativo</strong>, y <strong>fortalecer la comunicación interna</strong> entre empleados y administradores.</p>
-<hr>
-<h3>Tabla — Plan de Negocio</h3>
+El plan de negocio del proyecto **SDB ToolBox** busca demostrar que la solución es **viable, útil y sostenible** dentro del contexto de **Stanley Black & Decker – Medellín**.  
+Este documento analiza tanto los posibles **riesgos y contingencias** que podrían afectar la implementación del sistema, como su **viabilidad técnica, económica y operativa**, mostrando cómo el proyecto puede mantenerse en el tiempo y generar beneficios reales para la empresa.
 
-Categoría | Pregunta | Respuesta
--- | -- | --
-Riesgos y contingencias | ¿Se identificaron de forma clara los principales riesgos que podrían afectar la implementación o el éxito del proyecto? | Sí. Durante el desarrollo del proyecto se identificaron varios tipos de riesgos, tanto internos como externos, que podrían afectar su correcto funcionamiento o adopción. 1. Riesgos técnicos: pueden presentarse fallas en la conexión con los servicios en la nube, actualizaciones que generen incompatibilidades o lentitud en el sistema durante los días de mayor uso. 2. Riesgos humanos y organizacionales: algunos empleados podrían tener dificultades para adaptarse al uso de la aplicación o no utilizarla con frecuencia al inicio. 3. Riesgos económicos: aunque los costos de operación son bajos, podrían aumentar si la empresa decide ampliar el uso del sistema a otras sedes o si los proveedores de servicios en la nube suben sus tarifas. 4. Riesgos de seguridad: como toda plataforma digital, existe la posibilidad de accesos no autorizados o errores en el manejo de la información. Para cada uno de estos riesgos se establecieron acciones de prevención: mantener respaldos de la información, ofrecer capacitación inicial a los usuarios, planificar una campaña de adopción interna (“SBD Days”), controlar los costos mensuales de operación y aplicar protocolos de seguridad y acceso con autenticación corporativa. En general, todos los riesgos se consideran controlables y de bajo impacto, ya que el sistema está diseñado para ser estable, fácil de usar y con soporte documentado.
-Conclusión y viabilidad | ¿El análisis demuestra que el proyecto es viable técnica, económica y operativamente según la información presentada? | Sí. El análisis financiero y operativo demuestra que el proyecto es totalmente viable dentro del contexto de la empresa. Desde el punto de vista técnico, la aplicación se desarrolló con herramientas modernas y seguras, y su estructura en la nube permite que pueda mantenerse activa sin necesidad de infraestructura local costosa. En lo económico, los costos mensuales estimados (aproximadamente $680.000 COP) son bajos en comparación con el ahorro operativo estimado de $6.000.000 COP mensuales, lo que representa un superávit constante desde el primer mes. En lo operativo, el sistema facilita el trabajo de los administradores y agiliza la gestión de solicitudes, reduciendo errores humanos y tiempos de respuesta. Además, el proyecto es sostenible en el tiempo, ya que requiere poco mantenimiento, puede escalarse fácilmente a otras sedes de la empresa y está completamente alineado con los objetivos de modernización y transformación digital de Stanley Black & Decker.
+El propósito final del plan es asegurar que la aplicación pueda **mejorar los procesos internos**, **ahorrar tiempo administrativo**, y **fortalecer la comunicación interna** entre empleados y administradores.
 
+---
 
-<hr>
-<p>El proyecto <strong>SDB ToolBox</strong> demuestra ser <strong>viable, rentable y sostenible</strong>.<br>
-Su implementación no solo reduce los tiempos de gestión y los errores administrativos, sino que también mejora la experiencia de los empleados y fortalece la comunicación interna.</p>
-<ul>
-<li>
-<p><strong>Viabilidad técnica:</strong> utiliza tecnología segura, moderna y compatible con los sistemas actuales de la empresa.</p>
-</li>
-<li>
-<p><strong>Viabilidad económica:</strong> sus costos son bajos y generan un ahorro constante que permite recuperar la inversión inicial en menos de dos años.</p>
-</li>
-<li>
-<p><strong>Viabilidad operativa:</strong> simplifica procesos, mejora la organización interna y aumenta la satisfacción del usuario.</p>
-</li>
-</ul>
-<p>En conjunto, el análisis evidencia que SDB ToolBox <strong>cumple los objetivos planteados</strong>, tiene un <strong>impacto positivo en la empresa</strong>, y puede mantenerse a largo plazo con <strong>mínimos costos de operación</strong>.<br>
-Por lo tanto, el proyecto se considera <strong>exitoso y totalmente viable para su implementación definitiva</strong>.</p>
+### Tabla — Plan de Negocio
+
+| **Categoría** | **Pregunta** | **Respuesta** |
+|:--|:--|:--|
+| **Riesgos y contingencias** | ¿Se identificaron de forma clara los principales riesgos que podrían afectar la implementación o el éxito del proyecto? | **Sí.** Durante el desarrollo del proyecto se identificaron varios tipos de riesgos generales que podrían afectar su correcto funcionamiento o adopción:<br><br>**1. Riesgos técnicos:** podrían presentarse fallas temporales en los servicios en la nube o lentitud del sistema en momentos de alta demanda.<br>**2. Riesgos humanos y organizacionales:** algunos empleados pueden tener dificultades para adaptarse al uso de la aplicación o no utilizarla con frecuencia al inicio.<br>**3. Riesgos económicos:** aunque los costos de operación son bajos, podrían aumentar si la empresa decide ampliar el uso del sistema o si cambian los precios de los servicios tecnológicos.<br>**4. Riesgos de seguridad:** existe la posibilidad de accesos no autorizados o manejo incorrecto de información sensible.<br><br>Para todos estos casos se definieron **acciones de prevención**, como capacitaciones para los usuarios, planes de respaldo de la información, monitoreo constante del uso del sistema y controles de acceso seguros. En general, se concluye que estos riesgos son **controlables y de bajo impacto**, ya que la aplicación fue diseñada para ser estable, fácil de mantener y segura. |
+| **Conclusión y viabilidad** | ¿El análisis demuestra que el proyecto es viable técnica, económica y operativamente según la información presentada? | **Sí.** El análisis financiero y operativo demuestra que el proyecto es completamente viable dentro del contexto de la empresa.<br><br>**Desde el punto de vista técnico**, la aplicación fue desarrollada con tecnologías seguras y modernas, lo que permite su mantenimiento a largo plazo sin necesidad de una gran infraestructura.<br>**Desde el punto de vista económico**, los costos mensuales estimados (alrededor de **$680.000 COP**) son bajos en comparación con el ahorro operativo que genera (aproximadamente **$6.000.000 COP** mensuales), lo que significa que el proyecto es rentable desde su implementación.<br>**En lo operativo**, el sistema facilita la gestión de solicitudes, reduce errores humanos y mejora la comunicación entre empleados y administradores.<br><br>Además, la aplicación puede escalarse fácilmente a otras sedes de la empresa y mantenerse activa con un esfuerzo mínimo, lo que confirma su **sostenibilidad y beneficio a largo plazo**. |
+
+---
+
+### Conclusión general del Plan de Negocio
+
+El proyecto **SDB ToolBox** se considera **viable, rentable y sostenible**.  
+Su implementación reduce los tiempos de gestión, mejora la eficiencia interna y refuerza la comunicación entre los miembros de la empresa.  
+
+- **Viabilidad técnica:** emplea herramientas modernas y confiables que aseguran un funcionamiento estable.  
+- **Viabilidad económica:** los costos operativos son bajos y el ahorro generado permite recuperar la inversión inicial en menos de dos años.  
+- **Viabilidad operativa:** simplifica procesos administrativos y mejora la organización interna.  
+
+ **SDB ToolBox cumple con los objetivos planteados**, genera un **impacto positivo en la empresa**, y puede mantenerse a largo plazo con **bajos costos y alta eficiencia**, por lo que se considera **exitoso y apto para su implementación definitiva**.
 
 
 ---
