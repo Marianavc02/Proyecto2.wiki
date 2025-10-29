@@ -1,5 +1,5 @@
-# Índice — Sprint 3: Producto Final
-
+# Sprint 3: Producto Final
+## Índice 
 1. [ Versión Final del Plan de Negocio](#-versión-final-del-plan-de-negocio)  
 2. [ Resultados Pruebas de Usabilidad](#-resultados-pruebas-de-usabilidad)  
 3. [ Manual de Usuario](#-manual-de-usuario)  
@@ -111,7 +111,6 @@ Se midieron los siguientes aspectos:
 
 El propósito de esta sección es evaluar la implementación técnica del código, el cumplimiento de las historias de usuario, y el uso adecuado de las herramientas de desarrollo y control de versiones.
 
----
 
 ###  Tabla de evaluación
 
