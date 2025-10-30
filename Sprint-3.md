@@ -13,7 +13,7 @@
   - [Link del Código](#link-del-código)
 ---
 ##  1. Versión Final del Plan de Negocio
-## 1. Versión Final del Plan de Negocio
+
 
 El plan de negocio del proyecto **SDB ToolBox** busca demostrar que la solución es **viable, útil y sostenible** dentro del contexto de **Stanley Black & Decker – Medellín**.  
 Este documento analiza tanto los posibles **riesgos y contingencias** que podrían afectar la implementación del sistema, como su **viabilidad técnica, económica y operativa**, mostrando cómo el proyecto puede mantenerse en el tiempo y generar beneficios reales para la empresa.
