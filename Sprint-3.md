@@ -59,19 +59,31 @@ Su implementación reduce los tiempos de gestión, mejora la eficiencia interna 
 Durante la ejecución de las pruebas de usabilidad se realizaron observaciones con usuarios reales pertenecientes al público objetivo del sistema.  
 Se midieron los siguientes aspectos:
 
-- Tiempo promedio de ejecución de las tareas: 
-  
-- Cantidad de errores o dificultades presentadas: 
+Las pruebas fueron realizadas con 7 integrantes de la compañía Stanley Black&Decker Service Colobia S.A.S
+Con estos integrantes se realizaron pruebas de usuario y pruebas de administrador, la duración total fue de 1 hora y se realizaron en la sede presencial de la compañía. Ubicados en el poblado, fueron realizadas el día 30 de octubre de 2025. 
 
-- Nivel de satisfacción del usuario: 
+- Tiempo promedio de ejecución de las tareas: 1 minuto
   
-- Claridad de la interfaz y flujo de navegación:
+- Cantidad de errores o dificultades presentadas: 2 
+
+- Nivel de satisfacción del usuario: 4/5
+  
+- Claridad de la interfaz y flujo de navegación: 4/5
 
 
 
 
 ###  Conclusión
-....
+
+Los resultados de las pruebas de usabilidad fueron altamente positivos. Todas las tareas propuestas fueron completadas con éxito por los participantes, lo que demuestra que la interfaz es intuitiva y funcional. Las observaciones y comentarios recibidos se centraron principalmente en aspectos estéticos menores, sin afectar la comprensión ni la interacción con el sistema.
+
+En promedio, los usuarios realizaron entre 3 y 4 clics por tarea, con un tiempo de ejecución aproximado de un minuto, lo que refleja una navegación eficiente y fluida. Además, la interacción fue muy positivamente valorada: todos los participantes manifestaron que la experiencia fue agradable y sencilla.
+
+En general, puede concluirse que el sistema cumple satisfactoriamente con los principios de usabilidad, ofreciendo una experiencia de usuario clara, rápida y atractiva, con oportunidades de mejora únicamente en aspectos visuales.  
+
+Link al formato usado para las pruebas: 
+
+
 ---
 ##  3. Manual de Usuario
 ### Guía general
