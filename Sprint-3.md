@@ -83,25 +83,10 @@ Link al formato usado para las pruebas:
 
 ---
 ##  3. Manual de Usuario
-### Guía general
-| **Manual de Usuario** |  |
-|:--|:--|
-| **Guía** | ● ¿El manual explica de forma clara, paso a paso, cómo utilizar las funciones principales de la aplicación con un lenguaje accesible para el público objetivo?<br>● ¿Incluye capturas de pantalla, ejemplos visuales o diagramas que faciliten la comprensión del uso de la app? |
----
+este manual de usuario tiene como propósito guiarte en el uso correcto y eficiente del sistema. Aquí encontrarás las instrucciones necesarias para acceder, navegar y aprovechar todas las funcionalidades que ofrece la plataforma. Te recomendamos seguir cada paso cuidadosamente para garantizar una experiencia óptima y resolver posibles dudas durante el uso del sistema.
 
-###  **Guía para Usuario**
-### Contenido: 
-### Foto Infografía: ###
+- link documento Pdf : https://drive.google.com/file/d/171s4OoY_1O9OTP_2RmTzO23c5WFAUlN9/view?usp=sharing
 
----
-###  **Guía para Administrador**
-### Contenido: 
-### Foto Infografía: ###
----
-### Anexos
-
-- Video Tutorial:  
-- Versión Pdf 
 ---
 
 ## 4. Despliegue de la Aplicación
