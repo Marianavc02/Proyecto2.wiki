@@ -81,6 +81,7 @@ A continuación se presentan algunas evidencias del proceso de prueba (capturas 
 
 <ul>
   <li>Captura de prueba de inicio de sesión exitosa.</li>
+
 ![inicioDeSesiuonExitoso](https://github.com/user-attachments/assets/0be302e9-b0fa-49ee-a2e4-dc26391fbd47)
 
   <li>Captura de prueba de inicio de sesión con contraseña incorrecta.</li>
@@ -88,9 +89,11 @@ A continuación se presentan algunas evidencias del proceso de prueba (capturas 
 ![contraseñaNoValida](https://github.com/user-attachments/assets/01c98e25-2ce2-4cbc-956f-e56b9bf8a67b)
 
   <li>captura de prueba de aplicacion de filtros.</li>
+
 ![aplicacionDeFiltros](https://github.com/user-attachments/assets/e26f0c58-6ae1-44f3-a939-2db4f9c5ecc9)
 
  <li>captura de prueba de aplicar filtros que no se cumplen.</li>
+
 ![FiltrosSIinProductos](https://github.com/user-attachments/assets/4fc895bb-7c78-45df-abdb-0173455e135d)
 
 </ul>
