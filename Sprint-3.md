@@ -46,12 +46,6 @@ Su implementación reduce los tiempos de gestión, mejora la eficiencia interna 
 ---
 ##  2. Resultados Pruebas de Usabilidad
 
-
-| **Ejecución de pruebas de usabilidad** |  |
-|:--|:--|
-| **Protocolo** | ● ¿Se aplicaron todas las tareas definidas en el protocolo tal como estaban planteadas?<br>● ¿Se reclutaron y utilizaron participantes que representen al público objetivo definido?<br>● ¿Se formularon correctamente las preguntas de seguimiento o entrevista posterior según el protocolo? |
-| **Resultado** | ● ¿Se recopilaron los datos esperados (tiempos, errores, satisfacción, observaciones)?<br>● ¿Se hizo un correcto análisis de los resultados y se plantearon conclusiones congruentes? |
-
 ---
 
 ### Análisis General
@@ -82,6 +76,9 @@ En promedio, los usuarios realizaron entre 3 y 4 clics por tarea, con un tiempo 
 En general, puede concluirse que el sistema cumple satisfactoriamente con los principios de usabilidad, ofreciendo una experiencia de usuario clara, rápida y atractiva, con oportunidades de mejora únicamente en aspectos visuales.  
 
 Link al formato usado para las pruebas: 
+
+[Resultados Pruebas](https://drive.google.com/file/d/1kW9QEK9n6V--sXVKm8_E6lAb0fdsDiHv/view?usp=sharing)
+
 
 
 ---
