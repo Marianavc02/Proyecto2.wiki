@@ -33,28 +33,28 @@ A continuación, se presenta un ejemplo del formato utilizado para registrar los
       <td>Iniciar sesión con credenciales válidas</td>
       <td>El sistema permite acceder al panel principal</td>
       <td>Acceso exitoso</td>
-      <td>✅ Aprobado</td>
+      <td> Aprobado</td>
     </tr>
     <tr>
       <td>CP-02</td>
       <td>Iniciar sesión con contraseña incorrecta</td>
       <td>Mostrar mensaje de error</td>
       <td>Se muestra “Credenciales inválidas”</td>
-      <td>✅ Aprobado</td>
+      <td> Aprobado</td>
     </tr>
     <tr>
       <td>CP-03</td>
       <td>aplicar filtros a productos</td>
       <td>Mostrar productos que cumplan con los filtros</td>
       <td>se mostro con exito los productos</td>
-      <td>✅ Aprobado</td>
+      <td> Aprobado</td>
     </tr>
     <tr>
       <td>CP-03</td>
       <td>aplicar filtros que no se cumplen</td>
       <td>que no muestre productos cuando ninguno cumple/td>
       <td>se mostro mensaje de que no hay productos para mostrar</td>
-      <td>✅ Aprobado</td>
+      <td> Aprobado</td>
     </tr>
   </tbody>
 </table>
