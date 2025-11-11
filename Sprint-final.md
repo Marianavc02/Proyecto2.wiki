@@ -101,3 +101,33 @@ A continuación se presentan algunas evidencias del proceso de prueba (capturas 
 <p>
 En conclusión, las pruebas funcionales manuales desempeñaron un papel esencial en la validación del sistema <strong>Stanley Black & Decker</strong>, asegurando que cada funcionalidad operara conforme a los objetivos establecidos y ofreciendo una base sólida para futuras mejoras.
 </p>
+
+
+
+# Pruebas de usabilidad
+
+Durante la ejecución de las pruebas de usabilidad se realizaron observaciones con usuarios reales pertenecientes al público objetivo del sistema. Estas pruebas permitieron evaluar aspectos como la facilidad de uso, la claridad de la interfaz, la eficiencia en la navegación y el nivel general de satisfacción del usuario; en estas pruebas fueron evaluadas 18 de las funcionalidades más relevantes del sistema. 
+
+Las pruebas fueron llevadas a cabo con siete integrantes de la compañía Stanley Black & Decker Service Colombia S.A.S., quienes participaron tanto en pruebas de usuario como en pruebas de administrador. La sesión tuvo una duración total de una hora y se realizó de forma presencial en la sede de la compañía ubicada en El Poblado, el día 30 de octubre de 2025, por temas de disponibilidad de los participantes cada tarea se pudo probar solamnete con una persona.
+
+Indicadores principales:
+
+* Tiempo promedio de ejecución de las tareas: 1 minuto
+
+* Cantidad de errores o dificultades presentadas: 2
+
+* Nivel de satisfacción del usuario: 4/5
+
+* Claridad de la interfaz y flujo de navegación: 4/5
+
+### Conclusión
+
+Los resultados obtenidos fueron altamente positivos y reflejan un sistema funcional, intuitivo y coherente con las expectativas del usuario final. Todas las tareas propuestas fueron completadas exitosamente, lo que evidencia una estructura de navegación clara y un diseño centrado en la experiencia del usuario.
+
+Las observaciones y comentarios recopilados se enfocaron principalmente en aspectos estéticos o de presentación, sin afectar la comprensión ni el desempeño funcional del sistema. En promedio, los participantes realizaron entre 3 y 4 clics por tarea, con un tiempo de ejecución de aproximadamente un minuto, demostrando una navegación ágil y fluida.
+
+La experiencia resultó altamente enriquecedora para el equipo de desarrollo, ya que permitió obtener una perspectiva externa y objetiva sobre la aplicación. El hecho de que las pruebas fueran realizadas con usuarios finales reales resultó especialmente valioso, pues ayudó a identificar detalles y posibles mejoras que, desde el punto de vista interno, podrían haber pasado inadvertidos.
+
+Asimismo, se evidenció que realizar este tipo de pruebas con mayor anticipación habría permitido implementar con más tiempo los ajustes sugeridos. No obstante, la retroalimentación obtenida fue de gran utilidad y reforzó la importancia de incluir etapas de validación temprana con usuarios reales dentro del proceso de desarrollo.
+
+En conclusión, el sistema cumple de manera satisfactoria con los principios de usabilidad, ofreciendo una experiencia de uso eficiente, agradable y accesible, con oportunidades de mejora centradas únicamente en detalles visuales y de diseño.
