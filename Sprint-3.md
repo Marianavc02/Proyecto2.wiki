@@ -2,9 +2,7 @@
 ## Índice 
 - [1. Versión Final del Plan de Negocio](#1-versión-final-del-plan-de-negocio)  
 - [2. Resultados Pruebas de Usabilidad](#2-resultados-pruebas-de-usabilidad)  
-- [3. Manual de Usuario](#3-manual-de-usuario)  
-  - [Guía para Usuario](#guía-para-usuario)  
-  - [Guía para Administrador](#guía-para-administrador)  
+- [3. Manual de Usuario](#3-manual-de-usuario)   
 - [4. Despliegue de la Aplicación](#4-despliegue-de-la-aplicación)  
 - [5. Desarrollo de Código](#5-desarrollo-de-código)  
 - [6. Anexos](#6-anexos)  
@@ -92,33 +90,30 @@ este manual de usuario tiene como propósito guiarte en el uso correcto y eficie
 ## 4. Despliegue de la Aplicación
 
 
-> 🟡 **Adjuntar el link a la aplicación en la Wiki y en el archivo README.**
-
-
 ### Tabla de evaluación
 
-| **Despliegue de la Aplicación** |  |
-|:--|:--|
-| **Despliegue** | ● ¿La aplicación está desplegada correctamente en una nube pública?<br>● En caso de tener un despliegue automático: ¿Es el proceso mantenible y escalable?<br>● En caso de tener un despliegue manual: ¿Es el proceso seguro y resiliente a errores? |
-| **Accesibilidad** | ● ¿La aplicación es accesible desde internet? |
-| **Documentación** | ● ¿La documentación del proceso de despliegue es completa y clara? |
+| **Despliegue de la Aplicación** | **Evidencia y Observaciones** |
+|---------------------------------|-------------------------------|
+| **Despliegue** <br> ● ¿La aplicación está desplegada correctamente en una nube pública? <br> ● En caso de tener un despliegue automático: ¿Es el proceso mantenible y escalable? <br> ● En caso de tener un despliegue manual: ¿Es el proceso seguro y resiliente a errores? |  La aplicación está desplegada en **Microsoft Azure** bajo una **suscripción gratuita de 30 días**. Durante este periodo, la aplicación funciona correctamente y es accesible públicamente. <br><br>  Actualmente **no existe un despliegue automático completo (CI/CD)**, por lo que la mantenibilidad aún puede mejorar. Sin embargo, la **aplicación es escalable** gracias a su arquitectura sólida y adaptable dentro de Azure. <br><br>  El **despliegue fue manual**, seguro y controlado. Azure permite restablecer el servicio ante errores, garantizando resiliencia básica. Lo único pendiente es integrar pruebas automáticas al flujo de despliegue para mejorar la prevención de fallos. |
+| **Accesibilidad** <br> ● ¿La aplicación es accesible desde internet? |  Sí. La aplicación es accesible desde **cualquier navegador web** con conexión a internet y funciona correctamente en distintos dispositivos. |
+| **Documentación** <br> ● ¿La documentación del proceso de despliegue es completa y clara? |  El proceso está documentado parcialmente. Se describen los pasos generales para el despliegue en Azure, pero aún faltan detalles específicos (capturas, comandos, configuraciones). <br><br> El procedimiento fue **arbitrario**, dado que la empresa ficticia *Stanley Black & Decker* no definió un estándar. Aun así, se tomaron decisiones técnicas adecuadas y funcionales. |
 
 ---
 
-###  Enlace de despliegue
+### 🔗 Enlace de despliegue
+[https://sbdtoolbox-f8d9c3fhh8ekcegh.brazilsouth-01.azurewebsites.net/](https://sbdtoolbox-f8d9c3fhh8ekcegh.brazilsouth-01.azurewebsites.net/)
+
+---
 
 ## 5. Desarrollo de Código
 
+### Tabla de evaluación
 
-El propósito de esta sección es evaluar la implementación técnica del código, el cumplimiento de las historias de usuario, y el uso adecuado de las herramientas de desarrollo y control de versiones.
+| **Desarrollo Sprint 3** | **Evidencia y Observaciones** |
+|--------------------------|-------------------------------|
+| **Cumplimiento funcional** <br> ● ¿Las historias de usuario planeadas para el Sprint 3 fueron implementadas correctamente en el MVP? |  Sí. Se implementaron correctamente las historias del **Sprint 3**, cumpliendo los requisitos funcionales:<br><br>• **RF_26:** Informar sobre política de compra – *Maocampog1*<br>• **RF_24:** Autollenar datos del acta de constancia – *alexahurtado08*<br>• **RF_28:** Imprimir resumen pedido – *luisNP21*<br>• **RF_29:** Acceso a la aplicación según disponibilidad programada – *Maocampog1*<br>• **FR_11:** Permitir búsqueda con filtros.<br><br>Todos los requisitos fueron validados en el MVP. |
+| **Gestión técnica del desarrollo** <br> ● ¿Se usaron adecuadamente las herramientas de desarrollo como Git? <br> ● ¿El repositorio contiene todo el código correspondiente al MVP? |  Sí. El equipo trabajó con **Git** de forma colaborativa, utilizando ramas por integrante y revisiones de *merge* antes de integrar cambios al *main*. <br><br> Se implementaron **pipelines básicos** para validar la calidad del código. <br><br>El repositorio contiene **todo el código correspondiente al MVP**, incluyendo los 26 requerimientos funcionales desarrollados a lo largo de los sprints. |
 
-
-###  Tabla de evaluación
-
-| **Desarrollo Sprint 3** |  |
-|:--|:--|
-| **Cumplimiento funcional** | ● ¿Las historias de usuario planeadas para el **Sprint 3** fueron implementadas correctamente en el MVP? |
-| **Gestión técnica del desarrollo** | ● ¿Se usaron adecuadamente las herramientas de desarrollo como **Git**?<br>● ¿El repositorio contiene todo el código correspondiente al **MVP**? |
 
 ---
 # 6. Anexos
